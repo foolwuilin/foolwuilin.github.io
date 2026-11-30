@@ -1,5 +1,5 @@
 ---
-title: Cutting at 45 in Tompkins Square Park, East Village
+title: 用 45 轉測穩定度：東村湯普金斯廣場公園的冬日刷碟
 summary: 2018 年一月中，我把 Numark PT01 擺在湯普金斯廣場公園的一張水泥棋桌上，轉速調到 45 轉，還刻意把不跳針的練習唱片留在包包裡，想看看這台小小的手提唱盤能不能穩穩咬住溝槽。這就是在東村最叛逆的公園裡，冬日黃昏刷碟的樣子。
 date: 2018-01-14T12:00:00
 section: scratch-the-world
