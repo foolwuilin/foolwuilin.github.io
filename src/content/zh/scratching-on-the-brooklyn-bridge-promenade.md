@@ -1,5 +1,5 @@
 ---
-title: Scratching on the Brooklyn Bridge Promenade
+title: 在布魯克林大橋步道上刷碟：站得太遠的那一次
 summary: 2018 年一月一個溫和的星期天，我把一台用電池的 Numark PT01 帶上布魯克林大橋的木棧步道，背對下曼哈頓刷了一分鐘。這篇寫的是在紐約最有名的橋上刷碟是什麼感覺，還有為什麼我應該站得離橋塔近一點。
 date: 2018-01-21T12:00:00
 section: scratch-the-world
