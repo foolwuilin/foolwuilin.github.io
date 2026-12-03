@@ -38,7 +38,7 @@ Instagram did the rest. Short clips of people cutting in cars, on beaches and on
 A working portablism kit has four parts:
 
 1. **A portable turntable** — battery-powered, with a scratch-friendly platter. Common choices:
-   - **Numark PT01 Scratch** (2016) — the one I use; affordable, light, with a built-in scratch switch.
+   - **Numark PT01 Scratch** (2016) — the one I use; affordable, light, with a built-in scratch switch. See my [long-term PT01 Scratch review](/gear/numark-pt01-scratch-review/).
    - **Reloop SPIN** (2019) — a portable scratch deck built around portablism, also used as a prize at DMC portablist finals.
    - **Stanton STX** (2023 relaunch) — notable for its built-in Innofader crossfader.
    - **Korg Handytraxx Play** (2024) — a newer portable player/looper inspired by the Vestax Handy Trax.

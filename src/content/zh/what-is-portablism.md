@@ -38,7 +38,7 @@ draft: false
 一套能用的便攜式刷碟設備有四個部分：
 
 1. **攜帶式唱盤**——電池供電、轉盤適合刷碟。常見選擇：
-   - **Numark PT01 Scratch**（2016）——我用的就是這台；便宜、輕，內建刷碟開關。
+   - **Numark PT01 Scratch**（2016）——我用的就是這台；便宜、輕，內建刷碟開關。詳見我的 [PT01 Scratch 長期評測](/zh-tw/numark-pt01-scratch-review/)。
    - **Reloop SPIN**（2019）——以便攜式刷碟為核心設計的攜帶式唱盤，也是 DMC 便攜式刷碟決賽的獎品之一。
    - **Stanton STX**（2023 年重新推出）——特色是內建 Innofader 推桿。
    - **Korg Handytraxx Play**（2024）——以 Vestax Handy Trax 為靈感的新一代攜帶式唱機／looper。
