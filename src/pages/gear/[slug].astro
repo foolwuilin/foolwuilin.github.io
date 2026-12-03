@@ -16,6 +16,14 @@ const { Content } = await entry.render();
 const d = entry.data;
 const pageUrl = abs(`/gear/${entry.slug}`);
 const img = cld(d.coverImage,{w:1200});
+// Traditional-Chinese translation, if one exists → hreflang + language switch
+const zhMatch = (await getCollection('zh')).find(z => !z.data.draft && z.data.section === 'gear' && z.data.enSlug === entry.slug);
+const zhPath = zhMatch ? `/zh-tw/${zhMatch.slug}/` : null;
+const alternates = zhMatch ? [
+  {hreflang:'en', href:pageUrl},
+  {hreflang:'zh-Hant-TW', href:abs(`/zh-tw/${zhMatch.slug}`)},
+  {hreflang:'x-default', href:pageUrl},
+] : [];
 const articleLd = {'@context':'https://schema.org','@type':'Article',
   headline:d.title, description:d.summary, image:img, datePublished:d.date.toISOString(),
   author:personRef, publisher:personRef,
@@ -25,9 +33,10 @@ const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',i
   {'@type':'ListItem',position:2,name:'Gear',item:abs('/gear')},
   {'@type':'ListItem',position:3,name:d.title,item:pageUrl}]};
 ---
-<BaseLayout title={d.title} description={d.summary} image={img} type="article" jsonld={[articleLd, breadcrumbLd, ...(faqLd(entry.body) ? [faqLd(entry.body)] : [])]}>
+<BaseLayout title={d.title} description={d.summary} image={img} type="article" alternates={alternates} jsonld={[articleLd, breadcrumbLd, ...(faqLd(entry.body) ? [faqLd(entry.body)] : [])]}>
   <Breadcrumbs items={[{label:'Home',href:'/'},{label:'Gear',href:'/gear'},{label:d.title}]} />
   <main class="container section">
+    {zhPath && <p class="meta"><strong>English (this page)</strong> ・ 🌐 <a href={zhPath}>中文</a></p>}
     <article class="prose">
       <h1>{d.title}</h1>
       <p class="lead">{d.summary}</p>
