@@ -1,5 +1,5 @@
 ---
-import { SITE } from '../lib/site';
+import { SITE, abs } from '../lib/site';
 interface Alternate { hreflang: string; href: string; }
 interface Props {
   title: string;
@@ -11,7 +11,7 @@ interface Props {
   alternates?: Alternate[];
 }
 const { title, description = SITE.description, image, type = 'website', jsonld, lang = 'en', alternates = [] } = Astro.props;
-const canonical = new URL(Astro.url.pathname, SITE.url).href.replace(/\/$/, '') || SITE.url;
+const canonical = abs(Astro.url.pathname);
 const ogImage = image || new URL('/favicon.png', SITE.url).href;
 const fullTitle = title === SITE.name ? title : `${title} — ${SITE.name}`;
 const blocks = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];

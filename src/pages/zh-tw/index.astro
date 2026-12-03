@@ -1,10 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { SITE } from '../../lib/site';
+import { SITE, abs } from '../../lib/site';
 import { getCollection } from 'astro:content';
 const items = (await getCollection('zh')).filter((e) => !e.data.draft).sort((a, b) => +b.data.date - +a.data.date);
-const zhUrl = new URL('/zh-tw', SITE.url).href;
+const zhUrl = abs('/zh-tw');
 const alternates = [
   { hreflang: 'en', href: SITE.url },
   { hreflang: 'zh-Hant-TW', href: zhUrl },

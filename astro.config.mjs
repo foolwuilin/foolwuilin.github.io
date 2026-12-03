@@ -1,12 +1,46 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import fs from 'node:fs';
+import path from 'node:path';
 
 // Public site URL. For MVP this is the GitHub Pages URL.
 // When foolwuilin.com is connected, change this one line.
+const SITE_URL = 'https://foolwuilin.github.io';
+
+// Map each page URL → its content date, so the sitemap carries <lastmod>.
+// Reads the `date:` line from each Markdown entry's frontmatter at build time.
+function contentDates() {
+  const map = new Map();
+  const sections = { 'scratch-the-world': 'scratch-the-world', tutorials: 'tutorials', gear: 'gear', zh: 'zh-tw' };
+  for (const [dir, urlBase] of Object.entries(sections)) {
+    const full = path.resolve('src/content', dir);
+    if (!fs.existsSync(full)) continue;
+    for (const file of fs.readdirSync(full)) {
+      if (!/\.mdx?$/.test(file)) continue;
+      const text = fs.readFileSync(path.join(full, file), 'utf8');
+      const m = text.match(/^date:\s*['"]?([0-9]{4}-[0-9]{2}-[0-9]{2}[^'"\n]*)/m);
+      const slugLine = text.match(/^slug:\s*['"]?([^'"\n]+)/m);
+      const slug = slugLine ? slugLine[1].trim() : file.replace(/\.mdx?$/, '');
+      const d = m ? new Date(m[1].trim()) : null;
+      if (d && !isNaN(d)) map.set(`${SITE_URL}/${urlBase}/${slug}/`, d.toISOString());
+    }
+  }
+  return map;
+}
+const dates = contentDates();
+
 export default defineConfig({
-  site: 'https://foolwuilin.github.io',
+  site: SITE_URL,
   trailingSlash: 'ignore',
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      serialize(item) {
+        const d = dates.get(item.url);
+        if (d) item.lastmod = d;
+        return item;
+      },
+    }),
+  ],
   build: { format: 'directory' },
   // Retired pages → forward to their replacement (preserves links + SEO).
   redirects: {

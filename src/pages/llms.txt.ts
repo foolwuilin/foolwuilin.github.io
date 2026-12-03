@@ -1,0 +1,45 @@
+// /llms.txt — a plain-text map of the site for AI assistants and LLM crawlers
+// (https://llmstxt.org). Regenerated on every build from the content collections.
+import type { APIRoute } from 'astro';
+import { getCollection } from 'astro:content';
+import { SITE, abs, sameAs } from '../lib/site';
+
+export const GET: APIRoute = async () => {
+  const byDate = (a: any, b: any) => a.data.date.valueOf() - b.data.date.valueOf();
+  const stw = (await getCollection('scratch-the-world')).filter((e) => !e.data.draft).sort(byDate);
+  const tutorials = (await getCollection('tutorials')).filter((e) => !e.data.draft);
+  const gear = (await getCollection('gear')).filter((e) => !e.data.draft);
+  const zh = (await getCollection('zh')).filter((e) => !e.data.draft).sort(byDate);
+  const line = (url: string, title: string, summary?: string) =>
+    `- [${title}](${url})${summary ? `: ${summary.replace(/\s+/g, ' ').trim()}` : ''}`;
+
+  const body = [
+    `# ${SITE.name}`,
+    '',
+    `> ${SITE.name} (also known as ${SITE.altNames.join(', ')}) is a Taipei-based turntablist and portablist. ` +
+      'He practises portablism — portable scratch DJing on a battery-powered turntable such as the Numark PT01 Scratch with a Mixfader — ' +
+      'and documents outdoor scratch sessions city by city in the "Scratch the World" travel diary, alongside scratch tutorials, gear guides and a Q&A.',
+    '',
+    `Site: ${SITE.url}/  ·  Traditional Chinese: ${abs('/zh-tw')}`,
+    `Profiles: ${sameAs.join(' · ')}`,
+    '',
+    '## Key pages',
+    line(abs('/about'), `About ${SITE.name}`, 'bio, training (Scratch DJ Academy NYC & LA, Dubspot LA) and affiliations'),
+    line(abs('/qa'), 'Scratching & Portablism Q&A', 'short answers about portablism, gear and scratching'),
+    line(abs('/scratch-the-world'), 'Scratch the World', 'city-by-city portable scratch travel diary'),
+    ...gear.map((e) => line(abs(`/gear/${e.slug}`), e.data.title, e.data.summary)),
+    ...tutorials.map((e) => line(abs(`/tutorials/${e.slug}`), e.data.title, e.data.summary)),
+    '',
+    '## Scratch the World — travel diary (oldest first)',
+    ...stw.map((e) => line(abs(`/scratch-the-world/${e.slug}`),
+      `${e.data.title} (${e.data.date.toISOString().slice(0, 10)}, ${e.data.location}${e.data.country ? ', ' + e.data.country : ''})`,
+      e.data.summary)),
+    '',
+    '## Optional',
+    '- Traditional Chinese (繁體中文) versions:',
+    ...zh.map((e) => `  ${line(abs(`/zh-tw/${e.slug}`), e.data.title)}`),
+    '',
+  ].join('\n');
+
+  return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+};

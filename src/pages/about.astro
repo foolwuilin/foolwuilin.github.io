@@ -1,12 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { SITE, sameAs } from '../lib/site';
+import { SITE, abs, sameAs, PERSON_ID, KNOWS_ABOUT } from '../lib/site';
 import hero from '../assets/hero.jpg';
 
 const personLd = {
-  '@context':'https://schema.org','@type':'Person',
-  name: SITE.name, alternateName: SITE.altNames, url: new URL('/about', SITE.url).href,
+  '@context':'https://schema.org','@type':'Person','@id':PERSON_ID,
+  knowsAbout: KNOWS_ABOUT,
+  name: SITE.name, alternateName: SITE.altNames, url: SITE.url, mainEntityOfPage: abs('/about'),
   image: new URL(hero.src, SITE.url).href,
   jobTitle:'Turntablist / Portablist DJ', nationality:'Taiwanese',
   homeLocation:{'@type':'Place', name:'Taipei, Taiwan'},
@@ -27,7 +28,7 @@ const breadcrumbLd = {
   '@context':'https://schema.org','@type':'BreadcrumbList',
   itemListElement:[
     {'@type':'ListItem',position:1,name:'Home',item:SITE.url},
-    {'@type':'ListItem',position:2,name:'About',item:new URL('/about',SITE.url).href},
+    {'@type':'ListItem',position:2,name:'About',item:abs('/about')},
   ],
 };
 ---

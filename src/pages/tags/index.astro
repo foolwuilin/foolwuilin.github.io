@@ -1,12 +1,12 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { SITE } from '../../lib/site';
+import { SITE, abs } from '../../lib/site';
 import { getAllTags } from '../../lib/tags';
 const tags = await getAllTags();
 const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
   {'@type':'ListItem',position:1,name:'Home',item:SITE.url},
-  {'@type':'ListItem',position:2,name:'Tags',item:new URL('/tags',SITE.url).href}]};
+  {'@type':'ListItem',position:2,name:'Tags',item:abs('/tags')}]};
 ---
 <BaseLayout title="Browse by Tag" description="Browse DJ FOOL Wuilin's tutorials, gear guides, and scratch travel diary by topic tag." jsonld={breadcrumbLd}>
   <Breadcrumbs items={[{label:'Home',href:'/'},{label:'Tags'}]} />

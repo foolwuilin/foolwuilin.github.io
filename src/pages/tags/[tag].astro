@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import TagBar from '../../components/TagBar.astro';
 import PostCard from '../../components/PostCard.astro';
-import { SITE } from '../../lib/site';
+import { SITE, abs } from '../../lib/site';
 import { getAllTags, getPostsByTagSlug } from '../../lib/tags';
 
 export async function getStaticPaths() {
@@ -17,15 +17,15 @@ export async function getStaticPaths() {
 }
 
 const { tag, slug, posts } = Astro.props;
-const pageUrl = new URL(`/tags/${slug}`, SITE.url).href;
+const pageUrl = abs(`/tags/${slug}`);
 const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
   {'@type':'ListItem',position:1,name:'Home',item:SITE.url},
-  {'@type':'ListItem',position:2,name:'Tags',item:new URL('/tags',SITE.url).href},
+  {'@type':'ListItem',position:2,name:'Tags',item:abs('/tags')},
   {'@type':'ListItem',position:3,name:tag,item:pageUrl}]};
 const collectionLd = {'@context':'https://schema.org','@type':'CollectionPage',
   name:`Posts tagged “${tag}”`, url:pageUrl,
   about:tag,
-  hasPart: posts.map(p => ({'@type':'CreativeWork', name:p.title, url:new URL(p.url,SITE.url).href}))};
+  hasPart: posts.map(p => ({'@type':'CreativeWork', name:p.title, url:abs(p.url)}))};
 ---
 <BaseLayout title={`Tagged: ${tag}`} description={`Every DJ FOOL Wuilin post tagged “${tag}” — tutorials, gear, and scratch-the-world entries on this topic.`} jsonld={[breadcrumbLd, collectionLd]}>
   <Breadcrumbs items={[{label:'Home',href:'/'},{label:'Tags',href:'/tags'},{label:tag}]} />

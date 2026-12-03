@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
-import { SITE, sameAs } from '../lib/site';
+import { SITE, sameAs, PERSON_ID, KNOWS_ABOUT } from '../lib/site';
 import { getCollection } from 'astro:content';
 import hero from '../assets/hero.jpg';
 
@@ -25,7 +25,8 @@ const categories = [
 ];
 
 const personLd = {
-  '@context':'https://schema.org','@type':'Person',
+  '@context':'https://schema.org','@type':'Person','@id':PERSON_ID,
+  knowsAbout: KNOWS_ABOUT,
   name: SITE.name, alternateName: SITE.altNames, url: SITE.url,
   jobTitle:'Turntablist / Portablist DJ', nationality:'Taiwanese',
   homeLocation:{'@type':'Place', name:'Taipei, Taiwan'},
@@ -33,7 +34,7 @@ const personLd = {
 };
 const siteLd = {
   '@context':'https://schema.org','@type':'WebSite',
-  name: SITE.name, url: SITE.url, description: SITE.description,
+  name: SITE.name, url: SITE.url, inLanguage:['en','zh-Hant-TW'], publisher:{'@id':PERSON_ID}, description: SITE.description,
 };
 const url = (k, slug) => `/${k}/${slug}`;
 ---
@@ -42,7 +43,7 @@ const url = (k, slug) => `/${k}/${slug}`;
     <div class="container">
       <p class="eyebrow">Scratch the World</p>
       <h1>I scratch the world like a tourist takes photos</h1>
-      <p class="lead">Tutorials, gear, and a city-by-city scratch diary from DJ FOOL Wuilin (吳奕霖) — a Taipei turntablist and portablist scratching everywhere he travels.</p>
+      <p class="lead">Tutorials, gear, and a city-by-city scratch diary from DJ FOOL Wuilin (DJ 負我 / 吳奕霖) — a Taipei turntablist and portablist scratching everywhere he travels.</p>
       <div class="cta">
         <a class="btn" href="/scratch-the-world">Explore Scratch the World</a>
         <a class="btn secondary" href="/tutorials">Learn to Scratch</a>

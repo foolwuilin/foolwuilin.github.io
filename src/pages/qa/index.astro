@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { SITE } from '../../lib/site';
+import { SITE, abs } from '../../lib/site';
 import { getCollection } from 'astro:content';
 const items = (await getCollection('qa')).sort((a,b)=>a.data.order-b.data.order);
 const faqLd = {'@context':'https://schema.org','@type':'FAQPage',
@@ -9,7 +9,7 @@ const faqLd = {'@context':'https://schema.org','@type':'FAQPage',
     acceptedAnswer:{'@type':'Answer',text:i.data.answer}}))};
 const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
   {'@type':'ListItem',position:1,name:'Home',item:SITE.url},
-  {'@type':'ListItem',position:2,name:'Q&A',item:new URL('/qa',SITE.url).href}]};
+  {'@type':'ListItem',position:2,name:'Q&A',item:abs('/qa')}]};
 // group by category, keep order
 const cats = [...new Set(items.map(i=>i.data.category))];
 ---
