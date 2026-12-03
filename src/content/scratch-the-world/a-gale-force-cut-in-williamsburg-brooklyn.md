@@ -8,7 +8,7 @@ lat: 40.7215
 lng: -73.9625
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/43-williamsburg-storm-2018-01-05.jpg
 coverAlt: DJ FOOL Wuilin scratching on a Numark PT01 portable turntable on the windswept Williamsburg waterfront in Brooklyn, January 2018
-youtube: ''
+youtube: fCXQD4tKcXs
 instagram: https://www.instagram.com/p/BdjAfTsAOs3/
 gear: Numark PT01 Scratch + Jesse Dean JDDX2R
 tags:

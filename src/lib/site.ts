@@ -9,7 +9,7 @@ export const SITE = {
   email: 'iichizero@yahoo.com.tw',
   socials: {
     instagram: 'https://www.instagram.com/foolwuilin/',
-    youtube: 'https://www.youtube.com/user/ichizero',
+    youtube: 'https://www.youtube.com/@foolwuilin',
     soundcloud: 'https://soundcloud.com/foolwuilin',
     mixcloud: 'https://www.mixcloud.com/foolwuilin/',
     facebook: 'https://www.facebook.com/foolwuilin',

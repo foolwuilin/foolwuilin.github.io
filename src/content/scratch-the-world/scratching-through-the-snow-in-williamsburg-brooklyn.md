@@ -8,7 +8,7 @@ lat: 40.7169
 lng: -73.9566
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/38-williamsburg-2017-12-10.jpg
 coverAlt: DJ FOOL Wuilin scratching a portable Numark PT01 turntable on a snowy December afternoon near the Bedford Avenue L in Williamsburg, Brooklyn.
-youtube: ''
+youtube: MbdsaxVFvWk
 instagram: https://www.instagram.com/p/Bcf_j7ugPIM/
 gear: Numark PT01 Scratch + Mixfader
 tags:

@@ -7,7 +7,7 @@ enSlug: a-gale-force-cut-in-williamsburg-brooklyn
 location: 威廉斯堡，布魯克林，紐約
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/43-williamsburg-storm-2018-01-05.jpg
 coverAlt: DJ FOOL Wuilin 在 2018 年一月、狂風吹襲的布魯克林威廉斯堡濱水區，用 Numark PT01 手提唱盤刷碟
-youtube: ''
+youtube: fCXQD4tKcXs
 instagram: https://www.instagram.com/p/BdjAfTsAOs3/
 tags:
   - New York

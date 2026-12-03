@@ -7,7 +7,7 @@ enSlug: scratching-through-the-snow-in-williamsburg-brooklyn
 location: Williamsburg, Brooklyn
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/38-williamsburg-2017-12-10.jpg
 coverAlt: DJ FOOL Wuilin 在布魯克林威廉斯堡（Williamsburg）的一個下雪午後，用手提電池唱盤 Numark PT01 刷碟。
-youtube: ''
+youtube: MbdsaxVFvWk
 instagram: https://www.instagram.com/p/Bcf_j7ugPIM/
 tags:
   - New York

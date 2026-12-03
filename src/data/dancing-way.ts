@@ -3,7 +3,7 @@
 export const SERIES = {
   title: 'Scratching in A Dancing Way',
   titleZh: 'DJ 刷碟教學',
-  channel: 'https://www.youtube.com/user/ichizero',
+  channel: 'https://www.youtube.com/@foolwuilin',
 };
 export const EPISODES: { ep: number; id: string; name: string }[] = [
   { ep: 1, id: 'bUyNuPAyYpU', name: 'Baby Scratch' },
