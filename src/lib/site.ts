@@ -17,6 +17,7 @@ export const SITE = {
     wordpress: 'https://foolwuilin.wordpress.com/',
     threads: 'https://www.threads.net/@foolwuilin',
     tiktok: 'https://www.tiktok.com/@foolwuilin',
+    gravatar: 'https://gravatar.com/foolwuilin',
   },
 };
 

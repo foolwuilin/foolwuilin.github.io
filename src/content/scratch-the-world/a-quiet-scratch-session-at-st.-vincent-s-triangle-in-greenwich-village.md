@@ -8,7 +8,7 @@ lat: 40.7378
 lng: -74.0005
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/22-st-vincents-triangle-2017-10-29.jpg
 coverAlt: DJ FOOL Wuilin scratching a battery-powered Numark PT01 portable turntable under the white triangular steel canopy of the New York City AIDS Memorial at St. Vincent's Triangle, Greenwich Village
-youtube: ''
+youtube: iuqf0WBO3Ls
 instagram: https://www.instagram.com/p/BazGizeg6Eg/
 gear: Numark PT01 Scratch
 tags:

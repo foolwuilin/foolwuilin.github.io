@@ -7,7 +7,7 @@ enSlug: not-cold-at-all-a-freezing-cut-at-union-square-new-york
 location: Union Square, New York City
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/36-union-square-2017-11-27.jpg
 coverAlt: DJ 負我吳奕霖在紐約曼哈頓聯合廣場，用手提式 Numark PT01 唱盤刷碟
-youtube: ''
+youtube: 7f_0uzmp13Y
 instagram: https://www.instagram.com/p/Bb-AqHOgr5f/
 tags:
   - New York

@@ -7,7 +7,7 @@ enSlug: scratching-on-the-brooklyn-bridge-promenade
 location: 布魯克林大橋，紐約
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/45-brooklyn-bridge-2018-01-21.jpg
 coverAlt: DJ FOOL Wuilin 在紐約布魯克林大橋行人步道上用 Numark PT01 手提唱盤刷碟
-youtube: ''
+youtube: FOUHRzsI6Bc
 instagram: https://www.instagram.com/p/BeMAGi_Am03/
 tags:
   - New York

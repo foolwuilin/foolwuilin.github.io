@@ -8,7 +8,7 @@ lat: 25.0347
 lng: 121.5217
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/16-chiang-kai-shek-memorial-hall-2017-09-29.jpg
 coverAlt: Chiang Kai-shek Memorial Hall's white main hall and blue octagonal roof framed by the plaza's main gate at Liberty Square, Taipei
-youtube: ''
+youtube: FKisSRJ58tU
 instagram: https://www.instagram.com/p/BZoXQd6g99W/
 gear: Numark PT01 Scratch + Mixfader
 tags:

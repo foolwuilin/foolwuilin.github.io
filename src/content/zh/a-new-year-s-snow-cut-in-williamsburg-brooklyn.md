@@ -7,7 +7,7 @@ enSlug: a-new-year-s-snow-cut-in-williamsburg-brooklyn
 location: 威廉斯堡，布魯克林
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/42-williamsburg-new-year-2018-01-01.jpg
 coverAlt: DJ FOOL Wuilin 在 2018 年元旦，於布魯克林威廉斯堡的雪地裡刷一台電池供電的 Numark PT01 手提唱盤
-youtube: ''
+youtube: gbjlGk8SPSY
 instagram: https://www.instagram.com/p/BdYYRQ5Axfs/
 tags:
   - New York

@@ -8,7 +8,7 @@ lat: 40.7146
 lng: -73.9563
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/42-williamsburg-new-year-2018-01-01.jpg
 coverAlt: DJ FOOL Wuilin scratching a battery-powered Numark PT01 turntable in the snow in Williamsburg, Brooklyn on New Year's Day 2018
-youtube: ''
+youtube: gbjlGk8SPSY
 instagram: https://www.instagram.com/p/BdYYRQ5Axfs/
 gear: Numark PT01 Scratch + Jesse Dean JDDX2R
 tags:

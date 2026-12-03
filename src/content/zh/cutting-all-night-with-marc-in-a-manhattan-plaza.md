@@ -7,7 +7,7 @@ enSlug: cutting-all-night-with-marc-in-a-manhattan-plaza
 location: 美國紐約曼哈頓
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/24-new-york-night-2017-11-01.jpg
 coverAlt: 夜晚的曼哈頓廣場，混凝土桌上擺著電池供電的 Numark PT01 Scratch 唱盤，背景是串燈眩光與光禿禿的樹
-youtube: ''
+youtube: AsWzUfn9GNc
 instagram: https://www.instagram.com/p/Ba78TAbgHBr/
 tags:
   - New York

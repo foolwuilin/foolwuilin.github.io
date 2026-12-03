@@ -7,7 +7,7 @@ enSlug: scratching-at-national-taiwan-university-taipei
 location: 國立臺灣大學，台北
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/12-ntu-taipei-2017-09-16.jpg
 coverAlt: 一台電池供電的 Numark PT01 便攜式唱盤放在台北國立臺灣大學（台大）校園的長椅上，背後是椰林大道的大王椰子樹
-youtube: ''
+youtube: wyqkL6zmzQU
 instagram: https://www.instagram.com/p/BZGunm3gnmv/
 tags:
   - Taipei

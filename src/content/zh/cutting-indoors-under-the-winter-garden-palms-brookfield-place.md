@@ -7,7 +7,7 @@ enSlug: cutting-indoors-under-the-winter-garden-palms-brookfield-place
 location: Brookfield Place, New York City
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/39-brookfield-place-2017-12-17.jpg
 coverAlt: DJ 負我（吳奕霖）在布魯克菲爾德廣場冬園中庭，於發著綠光的節慶燈籠與高大棕櫚樹下，以剪影之姿操作手提唱盤。
-youtube: ''
+youtube: HzdRrvO86S8
 instagram: https://www.instagram.com/p/BcyGNE7ABx7/
 tags:
   - New York

@@ -7,7 +7,7 @@ enSlug: cutting-with-friends-at-mccarren-park-brooklyn
 location: McCarren Park 麥卡倫公園，紐約布魯克林威廉斯堡／綠點
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/19-mccarren-park-2017-10-13.jpg
 coverAlt: 一台電池供電的 Numark PT01 Scratch 便攜唱盤，放在紐約布魯克林 McCarren 公園灑滿陽光的野餐桌上，正在戶外刷碟。
-youtube: ''
+youtube: MB38K6EybNg
 instagram: https://www.instagram.com/p/BaMUcRygyKE/
 tags:
   - New York

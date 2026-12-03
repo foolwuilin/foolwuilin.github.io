@@ -28,6 +28,7 @@ export const GET: APIRoute = async () => {
     line(abs('/qa'), 'Scratching & Portablism Q&A', 'short answers about portablism, gear and scratching'),
     line(abs('/scratch-the-world'), 'Scratch the World', 'city-by-city portable scratch travel diary'),
     ...gear.map((e) => line(abs(`/gear/${e.slug}`), e.data.title, e.data.summary)),
+    line(abs('/tutorials/scratching-in-a-dancing-way'), 'Scratching in A Dancing Way (DJ 刷碟教學)', 'free 22-episode video scratch course in Chinese with English subtitles, baby scratch to 5-click flare'),
     ...tutorials.map((e) => line(abs(`/tutorials/${e.slug}`), e.data.title, e.data.summary)),
     '',
     '## Scratch the World — travel diary (oldest first)',

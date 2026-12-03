@@ -7,7 +7,7 @@ enSlug: scratching-at-liberty-square-chiang-kai-shek-memorial-hall-taipei
 location: 台北 自由廣場
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/16-chiang-kai-shek-memorial-hall-2017-09-29.jpg
 coverAlt: 從自由廣場的主牌樓望向中正紀念堂：白色主體建築與寶藍色八角屋頂，台北
-youtube: ''
+youtube: FKisSRJ58tU
 instagram: https://www.instagram.com/p/BZoXQd6g99W/
 tags:
   - Taipei

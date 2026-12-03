@@ -7,7 +7,7 @@ enSlug: scratching-at-washington-square-park-in-greenwich-village
 location: 華盛頓廣場公園，格林威治村，曼哈頓
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/31-washington-square-park-2017-11-04.jpg
 coverAlt: DJ FOOL Wuilin 2017 年 11 月在曼哈頓華盛頓廣場公園使用可攜式 Numark PT01 唱盤刷碟
-youtube: ''
+youtube: cd8JQefMKwc
 instagram: https://www.instagram.com/p/BbFEIEGgxuT/
 tags:
   - New York

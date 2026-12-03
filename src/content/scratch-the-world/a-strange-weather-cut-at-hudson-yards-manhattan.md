@@ -8,7 +8,7 @@ lat: 40.7558
 lng: -74.0008
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/37-hudson-yards-2017-12-06.jpg
 coverAlt: A battery-powered portable turntable set up on a granite plaza at 34th Street–Hudson Yards in Manhattan, with half-built towers and construction cranes rising behind the fences on a grey winter day.
-youtube: ''
+youtube: aQhzaoJjQHI
 instagram: https://www.instagram.com/p/BcVQdNQg7-v/
 gear: Numark PT01 Scratch + Mixfader
 tags:

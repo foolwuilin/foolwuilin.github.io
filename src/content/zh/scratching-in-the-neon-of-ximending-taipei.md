@@ -7,7 +7,7 @@ enSlug: scratching-in-the-neon-of-ximending-taipei
 location: 西門町 Ximending，台北市萬華區
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/17-ximending-2017-10-04.jpg
 coverAlt: DJ 負我在台北西門町霓虹閃爍的行人徒步區，用電池供電的 Numark PT01 便攜式唱盤刷碟
-youtube: ''
+youtube: ED6VOdUxc_c
 instagram: https://www.instagram.com/p/BZzGX3VgETW/
 tags:
   - Taipei

@@ -7,7 +7,7 @@ enSlug: a-strange-weather-cut-at-hudson-yards-manhattan
 location: Hudson Yards, New York City
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/37-hudson-yards-2017-12-06.jpg
 coverAlt: 一台電池供電的手提唱盤架在曼哈頓 34 街–哈德遜廣場的花崗岩廣場上，工地圍籬後方是蓋到一半的高樓與起重機，天色是灰濛濛的冬日。
-youtube: ''
+youtube: aQhzaoJjQHI
 instagram: https://www.instagram.com/p/BcVQdNQg7-v/
 tags:
   - New York

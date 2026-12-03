@@ -8,7 +8,7 @@ lat: 40.7206
 lng: -73.951
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/19-mccarren-park-2017-10-13.jpg
 coverAlt: A battery-powered Numark PT01 Scratch portable turntable on a sunlit picnic table in McCarren Park, Brooklyn, during an outdoor scratch session.
-youtube: ''
+youtube: MB38K6EybNg
 instagram: https://www.instagram.com/p/BaMUcRygyKE/
 gear: Numark PT01 Scratch
 tags:

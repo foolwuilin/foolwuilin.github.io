@@ -7,7 +7,7 @@ enSlug: playing-tourist-with-a-turntable-at-rockefeller-center
 location: Rockefeller Center 洛克斐勒中心，紐約曼哈頓中城
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/20-rockefeller-center-2017-10-21.jpg
 coverAlt: DJ FOOL Wuilin 坐在紐約洛克斐勒中心下沉廣場旁的國旗圈邊，把一台電池供電的 Numark PT01 便攜唱盤放在腿上刷碟，身後是高聳的洛克斐勒廣場 30 號大樓。
-youtube: ''
+youtube: wpl7isCINe4
 instagram: https://www.instagram.com/p/BafK_buANPh/
 tags:
   - New York

@@ -8,7 +8,7 @@ lat: 25.0632
 lng: 121.5337
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/09-xingtian-gong-2017-09-06.jpg
 coverAlt: DJ FOOL Wuilin's battery-powered Numark PT01 portable turntable set up near Xingtian Temple in Taipei, with the temple's ornate dragon-and-qilin roofline behind it.
-youtube: ''
+youtube: W2-7xEIm_fE
 instagram: https://www.instagram.com/p/BYq6AR2AcHD/
 gear: Numark PT01 Scratch
 tags:

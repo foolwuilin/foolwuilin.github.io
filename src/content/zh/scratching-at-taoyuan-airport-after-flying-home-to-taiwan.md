@@ -7,7 +7,7 @@ enSlug: scratching-at-taoyuan-airport-after-flying-home-to-taiwan
 location: 桃園國際機場，台灣
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/06-taoyuan-airport-2017-08-29.jpg
 coverAlt: 一台用電池的 Numark PT01 便攜唱盤，架在桃園國際機場準備刷一段。
-youtube: ''
+youtube: xQbd26FXAFo
 instagram: https://www.instagram.com/p/BYWx6omFd5Y/
 tags:
   - Taoyuan

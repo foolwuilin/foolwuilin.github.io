@@ -7,7 +7,7 @@ enSlug: where-scratch-the-world-began-manhattan-2017
 location: 美國紐約 曼哈頓
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/01-manhattan-2017-06-25.jpg
 coverAlt: 兩台 Numark PT01 便攜式唱盤、刷碟黑膠、一顆 Mixfader 和一台 Bose SoundLink 喇叭，擺在紐約曼哈頓戶外的圓形石桌上
-youtube: ''
+youtube: I11ht3p5igA
 instagram: https://www.instagram.com/p/BVv66VXAAc5/
 tags:
   - New York

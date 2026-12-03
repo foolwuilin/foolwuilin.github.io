@@ -8,7 +8,7 @@ lat: 40.7061
 lng: -73.9969
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/45-brooklyn-bridge-2018-01-21.jpg
 coverAlt: DJ FOOL Wuilin scratching on a Numark PT01 portable turntable on the Brooklyn Bridge pedestrian promenade in New York
-youtube: ''
+youtube: FOUHRzsI6Bc
 instagram: https://www.instagram.com/p/BeMAGi_Am03/
 gear: Numark PT01 Scratch
 tags:

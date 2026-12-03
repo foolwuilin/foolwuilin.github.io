@@ -8,7 +8,7 @@ lat: 25.0797
 lng: 121.2342
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/06-taoyuan-airport-2017-08-29.jpg
 coverAlt: A battery-powered Numark PT01 portable turntable set up for a scratch session at Taiwan Taoyuan International Airport.
-youtube: ''
+youtube: xQbd26FXAFo
 instagram: https://www.instagram.com/p/BYWx6omFd5Y/
 gear: Numark PT01 Scratch
 tags:

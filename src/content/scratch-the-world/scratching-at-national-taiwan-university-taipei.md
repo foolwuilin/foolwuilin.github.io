@@ -8,7 +8,7 @@ lat: 25.0174
 lng: 121.5398
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/12-ntu-taipei-2017-09-16.jpg
 coverAlt: A battery-powered Numark PT01 portable turntable on a bench on the campus of National Taiwan University (NTU) in Taipei, with the Royal Palm trees of Palm Boulevard behind
-youtube: ''
+youtube: wyqkL6zmzQU
 instagram: https://www.instagram.com/p/BZGunm3gnmv/
 gear: Numark PT01 Scratch
 tags:

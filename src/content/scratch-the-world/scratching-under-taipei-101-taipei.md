@@ -8,7 +8,7 @@ lat: 25.0339
 lng: 121.5645
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/sz240.jpg
 coverAlt: A battery-powered Numark PT01 portable turntable set up in the plaza at the foot of Taipei 101 in Xinyi, Taipei
-youtube: ''
+youtube: 4cz2iolfb5Q
 instagram: https://www.instagram.com/p/BY7QD1CgFrb/
 gear: Numark PT01 Scratch
 tags:

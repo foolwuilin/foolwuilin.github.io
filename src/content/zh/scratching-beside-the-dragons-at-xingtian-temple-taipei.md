@@ -7,7 +7,7 @@ enSlug: scratching-beside-the-dragons-at-xingtian-temple-taipei
 location: 台北 行天宮
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/09-xingtian-gong-2017-09-06.jpg
 coverAlt: DJ FOOL Wuilin 用電池供電的 Numark PT01 便攜式唱盤，架在台北行天宮附近，背後是廟宇華麗的龍與麒麟屋脊。
-youtube: ''
+youtube: W2-7xEIm_fE
 instagram: https://www.instagram.com/p/BYq6AR2AcHD/
 tags:
   - Taipei

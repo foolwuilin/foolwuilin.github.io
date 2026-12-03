@@ -8,7 +8,7 @@ lat: 40.7359
 lng: -73.9911
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/02-union-square-2017-07-02.jpg
 coverAlt: DJ FOOL Wuilin and his friend Marc scratching on a Numark PT01 portable turntable on the grass under the trees at Union Square Park, New York
-youtube: ''
+youtube: '-0ssGBiXDeE'
 instagram: https://www.instagram.com/p/BWB7QWhAbzs/
 gear: Numark PT01 Scratch
 tags:

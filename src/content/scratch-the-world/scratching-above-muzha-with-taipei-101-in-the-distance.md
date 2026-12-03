@@ -8,7 +8,7 @@ lat: 24.968
 lng: 121.588
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/11-muzha-taipei101-2017-09-14.jpg
 coverAlt: A battery-powered Numark PT01 portable turntable on a hillside wall in Muzha, Taipei, with Taipei 101 rising from the forested mountain ridgeline in the distance
-youtube: ''
+youtube: iPi4Lyomx4o
 instagram: https://www.instagram.com/p/BY_v5JngYJO/
 gear: Numark PT01 Scratch
 tags:

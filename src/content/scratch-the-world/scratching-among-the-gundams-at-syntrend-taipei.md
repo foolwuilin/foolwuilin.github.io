@@ -8,7 +8,7 @@ lat: 25.0448
 lng: 121.5298
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/07-syntrend-2017-09-01.jpg
 coverAlt: DJ FOOL Wuilin scratching a battery-powered Numark PT01 portable turntable beside a life-size Unicorn Gundam statue inside Syntrend Creative Park in Taipei, Taiwan
-youtube: ''
+youtube: '-a92_QfBnNw'
 instagram: https://www.instagram.com/p/BYetXIdAuhR/
 gear: Numark PT01 Scratch
 tags:

@@ -7,7 +7,7 @@ enSlug: scratching-among-the-gundams-at-syntrend-taipei
 location: 台北 三創生活園區
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/07-syntrend-2017-09-01.jpg
 coverAlt: DJ 負我（吳奕霖）在台北三創生活園區裡，於一尊等身大的獨角獸鋼彈旁邊，刷著電池供電的 Numark PT01 便攜式唱盤
-youtube: ''
+youtube: '-a92_QfBnNw'
 instagram: https://www.instagram.com/p/BYetXIdAuhR/
 tags:
   - Taipei

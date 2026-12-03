@@ -7,7 +7,7 @@ enSlug: cutting-at-45-in-tompkins-square-park-east-village
 location: 湯普金斯廣場公園，東村，紐約
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/44-tompkins-square-park-2018-01-14.jpg
 coverAlt: DJ FOOL Wuilin 在 2018 年一月的黃昏，於紐約東村湯普金斯廣場公園的水泥桌上，用 Numark PT01 手提唱盤刷碟
-youtube: ''
+youtube: 5xnGb7O9ayo
 instagram: https://www.instagram.com/p/Bd6JvKIglnG/
 tags:
   - New York

@@ -7,7 +7,7 @@ enSlug: a-scratch-picnic-in-union-square-new-york
 location: 美國紐約 聯合廣場
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/02-union-square-2017-07-02.jpg
 coverAlt: DJ 負我（吳奕霖）和朋友 Marc 在紐約聯合廣場公園的樹蔭草地上，用一台 Numark PT01 便攜式唱盤刷碟
-youtube: ''
+youtube: '-0ssGBiXDeE'
 instagram: https://www.instagram.com/p/BWB7QWhAbzs/
 tags:
   - New York

@@ -8,7 +8,7 @@ lat: 25.04
 lng: 121.5601
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/08-sun-yat-sen-memorial-hall-2017-09-03.jpg
 coverAlt: DJ FOOL Wuilin scratching a portable Numark PT01 turntable on the stone plaza of Sun Yat-sen Memorial Hall, Taipei
-youtube: ''
+youtube: qrLjGlOCR4E
 instagram: https://www.instagram.com/p/BYjKVnlAVla/
 gear: Numark PT01 Scratch
 tags:

@@ -8,7 +8,7 @@ lat: 24.9988
 lng: 121.5811
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/11-taipei-zoo-2017-09-09.jpg
 coverAlt: DJ FOOL Wuilin scratching on a Numark PT01 portable turntable on the railing beside the giraffe enclosure at Taipei Zoo, September 2017
-youtube: ''
+youtube: HjnC4tXj9bE
 instagram: https://www.instagram.com/p/BYy-8nAAKSU/
 gear: Numark PT01 Scratch
 tags:

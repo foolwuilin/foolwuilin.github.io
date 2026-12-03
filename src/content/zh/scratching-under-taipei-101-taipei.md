@@ -7,7 +7,7 @@ enSlug: scratching-under-taipei-101-taipei
 location: 台北 台北101
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/sz240.jpg
 coverAlt: 在台北信義區、台北 101 腳下的廣場上架起的一台電池供電 Numark PT01 便攜式唱盤
-youtube: ''
+youtube: 4cz2iolfb5Q
 instagram: https://www.instagram.com/p/BY7QD1CgFrb/
 tags:
   - Taipei

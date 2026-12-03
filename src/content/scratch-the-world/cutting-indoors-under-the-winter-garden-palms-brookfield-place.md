@@ -8,7 +8,7 @@ lat: 40.7127
 lng: -74.0155
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/39-brookfield-place-2017-12-17.jpg
 coverAlt: DJ FOOL Wuilin silhouetted with a portable turntable under glowing green holiday lanterns and tall palms inside the Winter Garden atrium at Brookfield Place, New York
-youtube: ''
+youtube: HzdRrvO86S8
 instagram: https://www.instagram.com/p/BcyGNE7ABx7/
 gear: Numark PT01 Scratch + Mixfader
 tags:

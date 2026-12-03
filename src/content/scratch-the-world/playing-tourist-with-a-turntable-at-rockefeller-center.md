@@ -8,7 +8,7 @@ lat: 40.7587
 lng: -73.9787
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/20-rockefeller-center-2017-10-21.jpg
 coverAlt: DJ FOOL Wuilin scratching a battery-powered Numark PT01 portable turntable on his lap beside the ring of flags at Rockefeller Center's Lower Plaza, with 30 Rockefeller Plaza rising behind
-youtube: ''
+youtube: wpl7isCINe4
 instagram: https://www.instagram.com/p/BafK_buANPh/
 gear: Numark PT01 Scratch
 tags:

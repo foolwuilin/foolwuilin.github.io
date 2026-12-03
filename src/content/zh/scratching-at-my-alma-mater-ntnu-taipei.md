@@ -7,7 +7,7 @@ enSlug: scratching-at-my-alma-mater-ntnu-taipei
 location: 國立臺灣師範大學，台北
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/16-ntnu-taipei-2017-09-23.jpg
 coverAlt: DJ FOOL Wuilin 在台北國立臺灣師範大學（師大）以便攜式 Numark PT01 唱盤刷碟
-youtube: ''
+youtube: 1O0zeJ8uK74
 instagram: https://www.instagram.com/p/BZYuo_CAAnb/
 tags:
   - Taipei

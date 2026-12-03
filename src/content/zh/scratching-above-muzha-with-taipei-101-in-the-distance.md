@@ -7,7 +7,7 @@ enSlug: scratching-above-muzha-with-taipei-101-in-the-distance
 location: 木柵，台北
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/11-muzha-taipei101-2017-09-14.jpg
 coverAlt: 一台電池供電的 Numark PT01 便攜式唱盤放在木柵山坡的牆上，遠方的台北 101 從森林覆蓋的山稜線升起
-youtube: ''
+youtube: iPi4Lyomx4o
 instagram: https://www.instagram.com/p/BY_v5JngYJO/
 tags:
   - Taipei

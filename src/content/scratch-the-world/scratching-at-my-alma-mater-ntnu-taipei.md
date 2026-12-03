@@ -8,7 +8,7 @@ lat: 25.0264
 lng: 121.5285
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/16-ntnu-taipei-2017-09-23.jpg
 coverAlt: DJ FOOL Wuilin scratching a portable Numark PT01 turntable at National Taiwan Normal University (NTNU / 師大), Taipei
-youtube: ''
+youtube: 1O0zeJ8uK74
 instagram: https://www.instagram.com/p/BZYuo_CAAnb/
 gear: Numark PT01 Scratch
 tags:

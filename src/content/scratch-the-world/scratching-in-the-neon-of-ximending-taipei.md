@@ -8,7 +8,7 @@ lat: 25.0421
 lng: 121.5067
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/17-ximending-2017-10-04.jpg
 coverAlt: DJ FOOL Wuilin scratching on a battery-powered Numark PT01 portable turntable in the neon-lit pedestrian streets of Ximending, Taipei
-youtube: ''
+youtube: ED6VOdUxc_c
 instagram: https://www.instagram.com/p/BZzGX3VgETW/
 gear: Numark PT01 Scratch
 tags:

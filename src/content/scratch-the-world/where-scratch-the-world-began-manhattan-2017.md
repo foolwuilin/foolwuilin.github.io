@@ -8,7 +8,7 @@ lat: 40.7831
 lng: -73.9712
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/01-manhattan-2017-06-25.jpg
 coverAlt: Two Numark PT01 portable turntables with scratch records, a Mixfader, and a Bose SoundLink speaker set up on a round stone table outdoors in Manhattan, New York
-youtube: ''
+youtube: I11ht3p5igA
 instagram: https://www.instagram.com/p/BVv66VXAAc5/
 gear: Numark PT01 Scratch + Mixfader
 tags:

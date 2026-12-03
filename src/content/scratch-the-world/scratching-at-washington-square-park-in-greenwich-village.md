@@ -8,7 +8,7 @@ lat: 40.7308
 lng: -73.9973
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/31-washington-square-park-2017-11-04.jpg
 coverAlt: DJ FOOL Wuilin scratching on a portable Numark PT01 turntable in Washington Square Park, Manhattan, in November 2017
-youtube: ''
+youtube: cd8JQefMKwc
 instagram: https://www.instagram.com/p/BbFEIEGgxuT/
 gear: Numark PT01 Scratch
 tags:

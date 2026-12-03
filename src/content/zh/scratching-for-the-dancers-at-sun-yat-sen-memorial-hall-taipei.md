@@ -7,7 +7,7 @@ enSlug: scratching-for-the-dancers-at-sun-yat-sen-memorial-hall-taipei
 location: 台北 國父紀念館
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/08-sun-yat-sen-memorial-hall-2017-09-03.jpg
 coverAlt: DJ FOOL Wuilin 在台北國父紀念館的石磚廣場上刷一台便攜式 Numark PT01 唱盤
-youtube: ''
+youtube: qrLjGlOCR4E
 instagram: https://www.instagram.com/p/BYjKVnlAVla/
 tags:
   - Taipei

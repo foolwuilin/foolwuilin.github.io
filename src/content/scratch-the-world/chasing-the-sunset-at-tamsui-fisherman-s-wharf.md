@@ -8,7 +8,7 @@ lat: 25.1836
 lng: 121.4103
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/13-tamsui-2017-09-21.jpg
 coverAlt: DJ FOOL Wuilin scratching on a Numark PT01 portable turntable on the wooden boardwalk at Tamsui Fisherman's Wharf, with the river estuary and tetrapod breakwater behind at golden hour.
-youtube: ''
+youtube: B3F8Yf64llY
 instagram: https://www.instagram.com/p/BZRjrx5g5Hf/
 gear: Numark PT01 Scratch
 tags:

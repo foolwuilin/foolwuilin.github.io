@@ -8,7 +8,7 @@ lat: 40.7359
 lng: -73.9911
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/36-union-square-2017-11-27.jpg
 coverAlt: DJ FOOL Wuilin scratching on a portable Numark PT01 turntable on the steps of Union Square in Manhattan, New York
-youtube: ''
+youtube: 7f_0uzmp13Y
 instagram: https://www.instagram.com/p/Bb-AqHOgr5f/
 gear: Numark PT01 Scratch + Mixfader
 tags:

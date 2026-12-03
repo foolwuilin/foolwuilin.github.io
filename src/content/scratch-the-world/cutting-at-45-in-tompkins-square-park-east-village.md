@@ -8,7 +8,7 @@ lat: 40.7265
 lng: -73.9817
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/44-tompkins-square-park-2018-01-14.jpg
 coverAlt: DJ FOOL Wuilin scratching on a Numark PT01 portable turntable at a concrete table in Tompkins Square Park, East Village, at dusk in January 2018
-youtube: ''
+youtube: 5xnGb7O9ayo
 instagram: https://www.instagram.com/p/Bd6JvKIglnG/
 gear: Numark PT01 Scratch
 tags:

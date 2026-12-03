@@ -8,7 +8,7 @@ lat: 40.8081
 lng: -73.9295
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/33-tme-pro-recordings-2017-11-13.jpg
 coverAlt: Turntables and a mixer set up for a NYC cutting session at T.M.E. PRO Recordings in the South Bronx, with a DJ in a gold Skratcher tee mid-scratch, November 2017
-youtube: ''
+youtube: 14mkjzohfdE
 instagram: https://www.instagram.com/p/BbaseBUgd6g/
 gear: Numark PT01 Scratch + Mixfader
 tags:

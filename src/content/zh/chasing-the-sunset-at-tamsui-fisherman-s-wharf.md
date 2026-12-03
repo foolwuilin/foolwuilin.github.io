@@ -7,7 +7,7 @@ enSlug: chasing-the-sunset-at-tamsui-fisherman-s-wharf
 location: 淡水，新北市
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/13-tamsui-2017-09-21.jpg
 coverAlt: DJ 負我在淡水漁人碼頭的木棧道上，用 Numark PT01 便攜式唱盤刷碟，背後是黃昏時分的淡水河口與消波塊。
-youtube: ''
+youtube: B3F8Yf64llY
 instagram: https://www.instagram.com/p/BZRjrx5g5Hf/
 tags:
   - Tamsui

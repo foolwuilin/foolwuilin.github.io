@@ -8,7 +8,7 @@ lat: 40.7549
 lng: -73.984
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/24-new-york-night-2017-11-01.jpg
 coverAlt: A night-time Manhattan plaza with a battery-powered Numark PT01 Scratch turntable on a concrete table, string-light glare and bare trees in the background
-youtube: ''
+youtube: AsWzUfn9GNc
 instagram: https://www.instagram.com/p/Ba78TAbgHBr/
 gear: Numark PT01 Scratch
 tags:

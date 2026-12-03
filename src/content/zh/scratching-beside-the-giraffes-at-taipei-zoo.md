@@ -7,7 +7,7 @@ enSlug: scratching-beside-the-giraffes-at-taipei-zoo
 location: 台北 台北市立動物園
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/11-taipei-zoo-2017-09-09.jpg
 coverAlt: DJ 負我在台北市立動物園長頸鹿柵欄旁的欄杆上，用 Numark PT01 便攜式唱盤刷碟，攝於 2017 年 9 月
-youtube: ''
+youtube: HjnC4tXj9bE
 instagram: https://www.instagram.com/p/BYy-8nAAKSU/
 tags:
   - Taipei

@@ -7,7 +7,7 @@ enSlug: our-nyc-cutting-session-at-tme-pro-recordings-in-the-south-bronx
 location: 美國紐約布朗克斯 Mott Haven T.M.E. PRO Recordings
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/33-tme-pro-recordings-2017-11-13.jpg
 coverAlt: 2017 年 11 月南布朗克斯 T.M.E. PRO Recordings 的紐約 cutting session，桌上架滿唱盤與混音器，一位穿金色 Skratcher T 恤的 DJ 正在刷碟
-youtube: ''
+youtube: 14mkjzohfdE
 instagram: https://www.instagram.com/p/BbaseBUgd6g/
 tags:
   - New York
