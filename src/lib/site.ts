@@ -15,6 +15,8 @@ export const SITE = {
     facebook: 'https://www.facebook.com/foolwuilin',
     linkedin: 'https://www.linkedin.com/in/yilin-william-wu',
     wordpress: 'https://foolwuilin.wordpress.com/',
+    threads: 'https://www.threads.net/@foolwuilin',
+    tiktok: 'https://www.tiktok.com/@foolwuilin',
   },
 };
 
