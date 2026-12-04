@@ -29,6 +29,49 @@ function contentDates() {
 }
 const dates = contentDates();
 
+// IndexNow: when the site is built by GitHub Actions for a push, tell IndexNow
+// (Bing, Yandex, Seznam, Naver…) which pages changed in that push. The changed
+// files come from the push event payload; only URLs that exist in the built
+// sitemap are sent. Never fails the build, and does nothing on local builds.
+const INDEXNOW_KEY = '95bd2d4710697aebef457370af129732';
+const CONTENT_URLS = { 'scratch-the-world': 'scratch-the-world', tutorials: 'tutorials', gear: 'gear', zh: 'zh-tw' };
+function indexNow() {
+  return {
+    name: 'indexnow',
+    hooks: {
+      'astro:build:done': async ({ dir }) => {
+        try {
+          if (process.env.GITHUB_ACTIONS !== 'true' || process.env.GITHUB_EVENT_NAME !== 'push') return;
+          const event = JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
+          const files = new Set((event.commits || []).flatMap((c) => [...(c.added || []), ...(c.modified || [])]));
+          const urls = new Set();
+          let codeChanged = false;
+          for (const f of files) {
+            const m = f.match(/^src\/content\/([^/]+)\/(.+)\.mdx?$/);
+            if (m && CONTENT_URLS[m[1]]) urls.add(`${SITE_URL}/${CONTENT_URLS[m[1]]}/${m[2]}/`);
+            else if (/^src\/(pages|components|layouts|lib|data)\//.test(f) || f === 'astro.config.mjs') codeChanged = true;
+          }
+          if (codeChanged) ['/', '/scratch-the-world/', '/zh-tw/', '/gear/', '/tutorials/', '/about/'].forEach((p) => urls.add(SITE_URL + p));
+          const sm = path.join(dir.pathname, 'sitemap-0.xml');
+          if (fs.existsSync(sm)) {
+            const known = new Set([...fs.readFileSync(sm, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((x) => x[1]));
+            for (const u of [...urls]) if (!known.has(u)) urls.delete(u);
+          }
+          if (!urls.size) return;
+          const res = await fetch('https://api.indexnow.org/indexnow', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json; charset=utf-8' },
+            body: JSON.stringify({ host: new URL(SITE_URL).host, key: INDEXNOW_KEY, keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`, urlList: [...urls] }),
+          });
+          console.log(`[indexnow] submitted ${urls.size} URL(s): HTTP ${res.status}`);
+        } catch (err) {
+          console.warn('[indexnow] skipped:', err.message);
+        }
+      },
+    },
+  };
+}
+
 export default defineConfig({
   site: SITE_URL,
   trailingSlash: 'ignore',
@@ -40,6 +83,7 @@ export default defineConfig({
         return item;
       },
     }),
+    indexNow(),
   ],
   build: { format: 'directory' },
   // Retired pages → forward to their replacement (preserves links + SEO).

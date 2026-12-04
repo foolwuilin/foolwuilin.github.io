@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { SITE, abs, personRef } from '../../lib/site';
+import { cityOf, groupByCountry, type Session } from '../../lib/cities';
+import { getCollection } from 'astro:content';
+
+const all = (await getCollection('scratch-the-world')).filter((e) => !e.data.draft);
+const sessions: Session[] = all
+  .map((e) => ({ slug: e.slug, title: e.data.title, date: e.data.date, location: e.data.location, info: cityOf(e.data.location, e.data.country) }))
+  .filter((s): s is Session => !!s.info);
+const countries = groupByCountry(sessions);
+const nCities = countries.reduce((n, c) => n + c.cities.length, 0);
+const nCountries = countries.length;
+const firstYear = Math.min(...sessions.map((s) => s.date.getFullYear()));
+const pageUrl = abs('/scratch-the-world/cities');
+const zhUrl = abs('/zh-tw/cities');
+const title = `Scratch the World: Every City DJ FOOL Wuilin Has Scratched In`;
+const description = `DJ FOOL Wuilin has scratched on a portable turntable in ${nCities} cities across ${nCountries} countries since ${firstYear} — ${sessions.length} sessions in New York, Taipei, Shanghai, Dubai and more. Every city, every session, in one place.`;
+const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+
+const listLd = {
+  '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: pageUrl,
+  author: personRef, about: personRef,
+  mainEntity: { '@type': 'ItemList', numberOfItems: nCities,
+    itemListElement: countries.flatMap((c) => c.cities).map((g, i) => ({
+      '@type': 'ListItem', position: i + 1,
+      item: { '@type': 'Place', name: `${g.info.city}, ${g.info.country}` },
+    })) },
+};
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+  { '@type': 'Question', name: 'How many cities has DJ FOOL Wuilin scratched in?',
+    acceptedAnswer: { '@type': 'Answer', text: description } },
+  { '@type': 'Question', name: 'Which city has the most Scratch the World sessions?',
+    acceptedAnswer: { '@type': 'Answer', text: `${countries[0].cities[0].info.city}, with ${countries[0].cities[0].sessions.length} sessions.` } },
+] };
+const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
+  {'@type':'ListItem',position:1,name:'Home',item:SITE.url},
+  {'@type':'ListItem',position:2,name:'Scratch the World',item:abs('/scratch-the-world')},
+  {'@type':'ListItem',position:3,name:'Cities',item:pageUrl}]};
+const alternates = [
+  { hreflang: 'en', href: pageUrl },
+  { hreflang: 'zh-Hant-TW', href: zhUrl },
+  { hreflang: 'x-default', href: pageUrl },
+];
+---
+<BaseLayout title={title} description={description} jsonld={[listLd, faqLd, breadcrumbLd]} alternates={alternates}>
+  <Breadcrumbs items={[{label:'Home',href:'/'},{label:'Scratch the World',href:'/scratch-the-world'},{label:'Cities'}]} />
+  <main class="container section">
+    <p class="meta"><strong>English (this page)</strong> ・ 🌐 <a href="/zh-tw/cities/">中文</a></p>
+    <article class="prose">
+      <h1>Every city I've scratched in</h1>
+      <p class="lead">{description}</p>
+      <p>I'm DJ FOOL Wuilin (DJ 負我). Since {firstYear} I've carried a Numark PT01 Scratch to scratch outdoors wherever I travel — <a href="/gear/what-is-portablism/">that's portablism</a>. Here's every <a href="/scratch-the-world/">Scratch the World</a> session, grouped by country and city.</p>
+      {countries.map((c) => (
+        <section>
+          <h2>{c.country} <small class="meta">· {c.cities.reduce((n, g) => n + g.sessions.length, 0)} sessions</small></h2>
+          {c.cities.map((g) => (
+            <>
+              <h3>{g.info.city} ({g.sessions.length})</h3>
+              <ul>
+                {g.sessions.map((s) => (
+                  <li><a href={`/scratch-the-world/${s.slug}/`}>{s.title}</a> <span class="meta">— {fmt(s.date)}</span></li>
+                ))}
+              </ul>
+            </>
+          ))}
+        </section>
+      ))}
+      <h2>Frequently asked questions</h2>
+      <h3>How many cities has DJ FOOL Wuilin scratched in?</h3>
+      <p>{description}</p>
+      <h3>Which city has the most Scratch the World sessions?</h3>
+      <p>{countries[0].cities[0].info.city}, with {countries[0].cities[0].sessions.length} sessions.</p>
+    </article>
+  </main>
+</BaseLayout>

@@ -12,7 +12,7 @@ interface Props {
 }
 const { title, description = SITE.description, image, type = 'website', jsonld, lang = 'en', alternates = [] } = Astro.props;
 const canonical = abs(Astro.url.pathname);
-const ogImage = image || new URL('/favicon.png', SITE.url).href;
+const ogImage = image || SITE.ogImage;
 const fullTitle = title === SITE.name ? title : `${title} — ${SITE.name}`;
 const blocks = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
 const ogLocale = lang.toLowerCase().startsWith('zh') ? 'zh_TW' : 'en_US';

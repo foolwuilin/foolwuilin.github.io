@@ -4,6 +4,8 @@ export const SITE = {
   description:
     'The home of scratch-the-world portablism — scratch tutorials, gear guides, a Q&A knowledge base, and a city-by-city scratch travel diary from Taipei turntablist DJ FOOL Wuilin.',
   url: 'https://foolwuilin.github.io',
+  // Default share image (1200×630), rendered by Cloudinary from the cover photo with a text overlay.
+  ogImage: 'https://res.cloudinary.com/nkbzi14a/image/upload/c_fill,w_1200,h_630,g_auto/co_black,e_colorize:40/l_text:Arial_76_bold:DJ%20FOOL%20Wuilin,co_white,g_south_west,x_60,y_150/l_text:Arial_40_bold:Portablism%20%C2%B7%20Scratch%20the%20World,co_white,g_south_west,x_62,y_90/stw/gear-my-portablism-setup-old-school.jpg',
   author: 'Yilin Wu',
   altNames: ['DJ 負我', 'DJ FOOLWuilin', 'FOOL Wuilin', '吳奕霖', 'Yilin Wu', 'foolwuilin'],
   email: 'iichizero@yahoo.com.tw',

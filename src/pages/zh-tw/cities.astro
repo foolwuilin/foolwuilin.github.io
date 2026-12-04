@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE, abs, personRef } from '../../lib/site';
+import { cityOf, groupByCountry, type Session } from '../../lib/cities';
+import { getCollection } from 'astro:content';
+
+// Chinese entries link back to their English entry; city/country come from the English data.
+const en = new Map((await getCollection('scratch-the-world')).filter((e) => !e.data.draft).map((e) => [e.slug, e]));
+const zh = (await getCollection('zh')).filter((e) => !e.data.draft && e.data.section === 'scratch-the-world');
+const sessions: Session[] = zh
+  .map((z) => { const e = en.get(z.data.enSlug); return e ? { slug: z.slug, title: z.data.title, date: z.data.date, location: z.data.location ?? e.data.location, info: cityOf(e.data.location, e.data.country) } : null; })
+  .filter((s): s is Session => !!s && !!s.info);
+const countries = groupByCountry(sessions);
+const nCities = countries.reduce((n, c) => n + c.cities.length, 0);
+const nCountries = countries.length;
+const firstYear = Math.min(...sessions.map((s) => s.date.getFullYear()));
+const pageUrl = abs('/zh-tw/cities');
+const enUrl = abs('/scratch-the-world/cities');
+const title = 'Scratch the World：DJ 負我刷過的每一座城市';
+const description = `DJ 負我（DJ FOOL Wuilin）從 ${firstYear} 年起，帶著攜帶式唱盤在 ${nCountries} 個國家、${nCities} 座城市刷碟，共 ${sessions.length} 場——紐約、台北、上海、杜拜等。每座城市、每一場，都整理在這裡。`;
+const fmt = (d: Date) => d.toLocaleDateString('zh-TW', { year: 'numeric', month: 'long', day: 'numeric' });
+
+const listLd = {
+  '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: pageUrl, inLanguage: 'zh-Hant-TW',
+  author: personRef, about: personRef,
+  mainEntity: { '@type': 'ItemList', numberOfItems: nCities,
+    itemListElement: countries.flatMap((c) => c.cities).map((g, i) => ({
+      '@type': 'ListItem', position: i + 1, item: { '@type': 'Place', name: `${g.info.cityZh}，${g.info.countryZh}` },
+    })) },
+};
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+  { '@type': 'Question', name: 'DJ 負我在幾座城市刷過碟？', acceptedAnswer: { '@type': 'Answer', text: description } },
+  { '@type': 'Question', name: 'Scratch the World 哪一座城市的場次最多？',
+    acceptedAnswer: { '@type': 'Answer', text: `${countries[0].cities[0].info.cityZh}，共 ${countries[0].cities[0].sessions.length} 場。` } },
+] };
+const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
+  {'@type':'ListItem',position:1,name:'首頁',item:SITE.url},
+  {'@type':'ListItem',position:2,name:'中文文章',item:abs('/zh-tw')},
+  {'@type':'ListItem',position:3,name:'城市索引',item:pageUrl}]};
+const alternates = [
+  { hreflang: 'en', href: enUrl },
+  { hreflang: 'zh-Hant-TW', href: pageUrl },
+  { hreflang: 'x-default', href: enUrl },
+];
+---
+<BaseLayout title={title} description={description} lang="zh-Hant-TW" jsonld={[listLd, faqLd, breadcrumbLd]} alternates={alternates}>
+  <nav class="breadcrumbs container" aria-label="Breadcrumb"><a href="/">首頁</a> › <a href="/zh-tw/">中文文章</a> › 城市索引</nav>
+  <main class="container section">
+    <p class="meta">🌐 <a href="/scratch-the-world/cities/">English</a> ・ <strong>中文（本頁）</strong></p>
+    <article class="prose">
+      <h1>我刷過的每一座城市</h1>
+      <p class="lead">{description}</p>
+      <p>我是 DJ 負我（DJ FOOL Wuilin）。{firstYear} 年起，我帶著 Numark PT01 Scratch，走到哪就在哪裡的戶外刷碟——這就是<a href="/zh-tw/what-is-portablism/">便攜式刷碟（Portablism）</a>。以下是每一場 Scratch the World，依國家和城市整理。</p>
+      {countries.map((c) => (
+        <section>
+          <h2>{c.countryZh} <small class="meta">· {c.cities.reduce((n, g) => n + g.sessions.length, 0)} 場</small></h2>
+          {c.cities.map((g) => (
+            <>
+              <h3>{g.info.cityZh}（{g.sessions.length}）</h3>
+              <ul>
+                {g.sessions.map((s) => (
+                  <li><a href={`/zh-tw/${s.slug}/`}>{s.title}</a> <span class="meta">— {fmt(s.date)}</span></li>
+                ))}
+              </ul>
+            </>
+          ))}
+        </section>
+      ))}
+      <h2>常見問題</h2>
+      <h3>DJ 負我在幾座城市刷過碟？</h3>
+      <p>{description}</p>
+      <h3>Scratch the World 哪一座城市的場次最多？</h3>
+      <p>{countries[0].cities[0].info.cityZh}，共 {countries[0].cities[0].sessions.length} 場。</p>
+    </article>
+  </main>
+</BaseLayout>
