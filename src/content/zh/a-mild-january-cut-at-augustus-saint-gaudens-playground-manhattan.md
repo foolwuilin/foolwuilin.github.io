@@ -1,5 +1,5 @@
 ---
-title: A Mild January Cut at Augustus Saint-Gaudens Playground, Manhattan
+title: 在曼哈頓 Augustus Saint-Gaudens 遊樂場：一月難得的暖天刷碟
 summary: 2018 年一月底一個難得溫暖的週末，DJ 負我（DJ FOOL Wuilin）帶著用電池的 Numark PT01 Scratch，在曼哈頓第二大道、Stuyvesant Town 旁的小校園公園 Augustus Saint-Gaudens 遊樂場刷碟。這篇寫的是這個安靜的 Gramercy 街角長什麼樣子、它以誰命名，以及在紐約的遊樂場刷碟要注意什麼。
 date: 2018-01-28T12:00:00
 section: scratch-the-world
