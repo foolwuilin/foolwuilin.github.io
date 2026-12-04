@@ -79,7 +79,7 @@ The techniques are the same. What changes is torque, platter size and where your
 
 - Keep the volume at conversation level; you're borrowing the space.
 - Don't block walkways, doorways or other performers' spots.
-- Check local rules — some parks and plazas restrict amplified sound; a small speaker usually keeps you on the right side of them.
+- Check local rules — some cities restrict amplified sound in parks and plazas, and in New York even a battery speaker technically needs an NYPD Sound Device Permit.
 - If someone asks you to move, move. There's always another corner.
 - Pack out everything you bring, including dead batteries.
 
