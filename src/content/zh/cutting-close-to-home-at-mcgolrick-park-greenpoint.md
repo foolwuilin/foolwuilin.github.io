@@ -1,5 +1,5 @@
 ---
-title: Cutting Close to Home at McGolrick Park, Greenpoint
+title: 在家附近刷碟：布魯克林 Greenpoint 的 McGolrick Park
 summary: 2018 年二月初，DJ 負我（DJ FOOL Wuilin）終於在平常只是路過的公園停了下來：布魯克林 Greenpoint 的 McGolrick Park。他把 Numark PT01 Scratch 放在光禿禿的大樹下的野餐桌上，旁邊就是 1910 年落成的地標涼亭。這篇寫的是這座公園的樣子、背後的歷史，以及怎麼在這裡刷碟又不吵到鄰居。
 date: 2018-02-04T12:00:00
 section: scratch-the-world
