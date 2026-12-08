@@ -8,7 +8,7 @@ lat: 40.7243
 lng: -73.9436
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/47-mcgolrick-park-2018-02-04.jpg
 coverAlt: DJ FOOL Wuilin scratching on a portable turntable at a picnic table under bare winter trees in McGolrick Park, Greenpoint, Brooklyn
-youtube: ''
+youtube: GYo4uEqZgUI
 instagram: https://www.instagram.com/p/BewGyuoAdoV/
 gear: Numark PT01 Scratch
 tags:
