@@ -2,16 +2,41 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { SITE, abs, sameAs, PERSON_ID, KNOWS_ABOUT } from '../lib/site';
-import hero from '../assets/hero.jpg';
+import { cityOf, groupByCountry, type Session } from '../lib/cities';
+import { getCollection } from 'astro:content';
+
+// Photos live on Cloudinary (never in the repo). Crops are explicit so the layout is stable.
+const CLD = 'https://res.cloudinary.com/nkbzi14a/image/upload';
+const photos = {
+  shenzhen: `${CLD}/f_auto,q_auto,w_1440/stw/about-shenzhen.jpg`,
+  dubai: `${CLD}/f_auto,q_auto,w_840/stw/about-burj-khalifa-2025-08-14.jpg`,
+  academy: `${CLD}/c_crop,x_60,y_20,w_1320,h_880/f_auto,q_auto,w_1320/stw/about-scratch-dj-academy.jpg`,
+};
+
+// Session numbers are counted from the published diary entries, so they never go stale.
+const sessions: Session[] = (await getCollection('scratch-the-world'))
+  .filter((e) => !e.data.draft)
+  .map((e) => ({ slug: e.slug, title: e.data.title, date: e.data.date, location: e.data.location, info: cityOf(e.data.location, e.data.country) }))
+  .filter((s): s is Session => !!s.info);
+const countries = groupByCountry(sessions);
+const nCities = countries.reduce((n, c) => n + c.cities.length, 0);
+
+const definition = 'DJ FOOL Wuilin (DJ 負我) is a Taipei-based turntablist and portablist who has carried a Numark PT01 Scratch to scratch outdoors in cities around the world since 2017, documented in his Scratch the World travel diary.';
+
+const faqs = [
+  { q: 'Who is DJ FOOL Wuilin?', a: definition + ' His real name is Yilin Wu (吳奕霖).' },
+  { q: 'Is DJ FOOL Wuilin the same person as DJ FOOL?', a: 'No. His stage name is always the full “DJ FOOL Wuilin”, or DJ 負我 in Chinese. He is Yilin Wu, a turntablist and portablist from Taiwan, and he has no connection to other performers who use the name DJ Fool.' },
+  { q: 'What turntable does DJ FOOL Wuilin use?', a: 'A Numark PT01 Scratch portable turntable. He owns two, and currently cuts on an Audio Innovate Mini Innofader with a Shure M44-7 cartridge.' },
+];
 
 const personLd = {
   '@context':'https://schema.org','@type':'Person','@id':PERSON_ID,
   knowsAbout: KNOWS_ABOUT,
   name: SITE.name, alternateName: SITE.altNames, url: SITE.url, mainEntityOfPage: abs('/about'),
-  image: new URL(hero.src, SITE.url).href,
+  image: [photos.shenzhen, photos.dubai],
   jobTitle:'Turntablist / Portablist DJ', nationality:'Taiwanese',
   homeLocation:{'@type':'Place', name:'Taipei, Taiwan'},
-  description:'Taipei-based turntablist and portablist, DJing since 2012, trained at Scratch DJ Academy (NYC & LA) and Dubspot LA; former Manufacturing Manager at Numark (inMusic); creator of the Scratch the World travel diary and the Scratching in A Dancing Way tutorial series.',
+  description: definition + ' DJing since 2012; trained at Scratch DJ Academy in Los Angeles (2016) and New York (2017–2018) and at Dubspot LA; Manufacturing Manager at Numark (inMusic) from 2018 to 2020; creator of the Scratching in A Dancing Way tutorial series.',
   alumniOf:[
     {'@type':'EducationalOrganization', name:'Scratch DJ Academy (New York)'},
     {'@type':'EducationalOrganization', name:'Scratch DJ Academy (Los Angeles)'},
@@ -24,6 +49,14 @@ const personLd = {
   ],
   sameAs,
 };
+const profileLd = {
+  '@context':'https://schema.org','@type':'ProfilePage', url: abs('/about'), name:'About DJ FOOL Wuilin',
+  mainEntity:{'@id':PERSON_ID},
+};
+const faqLd = {
+  '@context':'https://schema.org','@type':'FAQPage',
+  mainEntity: faqs.map((f) => ({'@type':'Question', name:f.q, acceptedAnswer:{'@type':'Answer', text:f.a}})),
+};
 const breadcrumbLd = {
   '@context':'https://schema.org','@type':'BreadcrumbList',
   itemListElement:[
@@ -32,43 +65,74 @@ const breadcrumbLd = {
   ],
 };
 ---
-<BaseLayout title="About DJ FOOL Wuilin" description="Who is DJ FOOL Wuilin (吳奕霖)? Bio, credentials, affiliations, and press kit for the Taipei turntablist and portablist." type="profile" jsonld={[personLd, breadcrumbLd]}>
+<BaseLayout title="About: Taipei Turntablist & Portablist" description="DJ FOOL Wuilin (DJ 負我, Yilin Wu) is a Taipei turntablist and portablist scratching the world on a Numark PT01 Scratch since 2017. Bio, timeline and press kit." type="profile" image={photos.shenzhen} jsonld={[profileLd, personLd, faqLd, breadcrumbLd]}>
   <Breadcrumbs items={[{label:'Home',href:'/'},{label:'About'}]} />
   <main class="container section">
     <article class="prose">
       <h1>About DJ FOOL Wuilin</h1>
-      <p class="lead">DJ FOOL Wuilin (real name Yilin Wu / 吳奕霖, also known as DJ 負我) is a Taipei-based turntablist and portablist who has been scratching since 2012.</p>
+      <p class="lead">{definition}</p>
 
-      <img src={hero.src} width="900" height="386" alt="DJ FOOL Wuilin cover image" />
+      <figure>
+        <img src={photos.shenzhen} width="1440" height="807" alt="DJ FOOL Wuilin scratching outdoors at sunset in Shenzhen, China, with skyscrapers behind him" />
+        <figcaption>Scratching in Shenzhen, China.</figcaption>
+      </figure>
 
       <h2>Who he is</h2>
-      <p>FOOL Wuilin cut his teeth in the New York scratch scene, training at <strong>Scratch DJ Academy</strong> in both New York and Los Angeles and at <strong>Dubspot LA</strong>. He later worked as a Manufacturing Manager at <strong>Numark</strong> (inMusic) — the company behind the PT01 Scratch portable turntable he carries on his travels. He's affiliated with Skratcher New York, Skratch Society, and Shih Hsin HDC, and is known for taking portable turntables out into the world — scratching in parks, on rooftops, and in the middle of Times Square.</p>
+      <p>DJ FOOL Wuilin is the stage name of <strong>Yilin Wu (吳奕霖)</strong>. Originally from Taiwan, he began teaching himself to DJ around 2012, learning from online resources such as YouTube videos.</p>
+      <p>He went on to train at <strong>Scratch DJ Academy</strong>: in Los Angeles from April to July 2016, with DJ Revolution and Mr. Choc, and in New York in 2017 and 2018, with DJ Dirty Digits, Esquire and Precision. He also studied DJing at <strong>Dubspot LA</strong>.</p>
+      <figure>
+        <img src={photos.academy} width="1320" height="880" loading="lazy" alt="DJ FOOL Wuilin cutting on two turntables and a mixer at Scratch DJ Academy" />
+        <figcaption>At Scratch DJ Academy.</figcaption>
+      </figure>
+      <p>He is best known for <a href="/gear/what-is-portablism/">portablism</a>: scratching on a small, battery-powered turntable, away from any DJ booth. The clips he filmed in the parks of New York and Taipei, in all kinds of weather, caught the attention of New York DJs and led to him joining <strong>Skratcher New York</strong>. He is also a member of Skratch Society and Shih Hsin HDC.</p>
+      <p>He has seen the gear from the inside too. From August 2018 to September 2020 he was a Manufacturing Manager at <strong>Numark</strong> (inMusic), the company behind the PT01 Scratch he travels with. He has also been a street dancer since 2004, and taught house dance at a Shih Hsin University student club from 2005 to 2007.</p>
 
-      <h2>Why "Scratch the World"</h2>
-      <p>His philosophy is simple: scratching while traveling is like a tourist taking photos. A photo holds a moment; a scratch does the same. Every city becomes a session, and this site is where those sessions — and the techniques behind them — are documented.</p>
+      <h2>Scratch the World</h2>
+      <p>His idea is simple: scratching while traveling is like a tourist taking photos. A photo holds a moment, and a scratch does the same. <a href="/scratch-the-world/">Scratch the World</a> is the diary of those moments. It has {sessions.length} sessions written up so far, in <a href="/scratch-the-world/cities/">{nCities} cities across {countries.length} countries</a>, from Times Square to Taipei 101 and the Burj Al Arab.</p>
+      <figure class="portrait">
+        <img src={photos.dubai} width="840" height="1494" loading="lazy" alt="DJ FOOL Wuilin scratching on a portable turntable on his lap below the Burj Khalifa in Dubai" />
+        <figcaption>Below the Burj Khalifa in Dubai, August 2025.</figcaption>
+      </figure>
 
-      <h2>Highlights</h2>
-      <ul>
-        <li>New Year's scratching live in Times Square, New York City</li>
-        <li>2017 Echo Music Festival at Gramercy Theatre, NYC (with Rice Boy Liu 柳暢源)</li>
-        <li>2018 Fusion Live Music Fair at Arlene's Grocery, NYC</li>
-        <li>2019 Spring Festival hosted by Gigabyte</li>
-        <li>Judge, Kut Up A Bao 2019 Taiwan Regional scratch DJ competition</li>
+      <h2>Timeline</h2>
+      <ul class="timeline">
+        <li><strong>2012</strong><span>Starts teaching himself to DJ from online videos.</span></li>
+        <li><strong>2016</strong><span>Trains at Scratch DJ Academy in Los Angeles with DJ Revolution and Mr. Choc.</span></li>
+        <li><strong>2017</strong><span>Trains at Scratch DJ Academy in New York, into 2018, with DJ Dirty Digits, Esquire and Precision. Films the <a href="/scratch-the-world/where-scratch-the-world-began-manhattan-2017/">first Scratch the World session</a> in Manhattan in June. Plays the Echo Music Festival at the Gramercy Theatre, New York, with Rice Boy Liu (柳暢源). Closes the year <a href="/scratch-the-world/times-square-nyc/">scratching in Times Square</a>.</span></li>
+        <li><strong>2018</strong><span>Plays the Fusion Live Music Fair at Arlene's Grocery, New York, with The Underground Channel. Launches the tutorial series <a href="/tutorials/scratching-in-a-dancing-way/">Scratching in A Dancing Way</a>. Joins Numark as a Manufacturing Manager in August. Judges at the Kut Up A Bao 2018 scratch battle.</span></li>
+        <li><strong>2019</strong><span>Completes the 22-episode tutorial series. Performs at Gigabyte's Spring Festival. Judges the Kut Up A Bao 2019 Taiwan Regional.</span></li>
+        <li><strong>2020</strong><span>Leaves Numark in September after two years.</span></li>
+        <li><strong>2022</strong><span>Scratches for <a href="/scratch-the-world/scratching-for-lunar-new-year-at-shanghai-no1-yaohan/">Lunar New Year in Shanghai</a>.</span></li>
+        <li><strong>2025</strong><span>Takes the turntable to Dubai and <a href="/scratch-the-world/burj-al-arab-dubai/">scratches by the Burj Al Arab</a>.</span></li>
+        <li><strong>2026</strong><span>Finishes the <a href="/scratch-the-world/year-in-review-9th-anniversary/">ninth year of Scratch the World</a>, with around 60 spots across Taiwan, Japan, China and the UAE in twelve months. Launches this website.</span></li>
       </ul>
 
-      <h2>Training &amp; affiliations</h2>
-      <ul>
-        <li>Scratch DJ Academy — New York &amp; Los Angeles alumni</li>
-        <li>Dubspot Los Angeles</li>
-        <li>Former Manufacturing Manager at Numark (inMusic)</li>
-        <li>Skratcher New York · Skratch Society · Shih Hsin HDC</li>
-      </ul>
+      <h2>Tutorials and gear</h2>
+      <p>He teaches scratching in <a href="/tutorials/scratching-in-a-dancing-way/">Scratching in A Dancing Way</a> (DJ 刷碟教學), a free 22-episode video course in Chinese with English subtitles. For the equipment, see <a href="/gear/my-portablism-setup/">his portablism setup</a> and his <a href="/gear/numark-pt01-scratch-review/">long-term Numark PT01 Scratch review</a>.</p>
 
-      <h2>Tutorials</h2>
-      <p>He teaches scratching in <a href="/tutorials/scratching-in-a-dancing-way/">Scratching in A Dancing Way</a> (DJ 刷碟教學), a free 22-episode video course in Chinese with English subtitles.</p>
+      <h2 id="press-kit">Press kit</h2>
+      <p>Please write the name in full as <strong>DJ FOOL Wuilin</strong>, or <strong>DJ 負我</strong> in Chinese. The bios below are free to use for events, articles and interviews.</p>
+      <h3>Short bio</h3>
+      <blockquote data-bio="short">DJ FOOL Wuilin (DJ 負我) is a Taipei-based turntablist and portablist. Since 2017 he has carried a Numark PT01 Scratch portable turntable to scratch outdoors in cities around the world, a journey he documents in his Scratch the World travel diary. He is a member of Skratcher New York and Skratch Society.</blockquote>
+      <h3>Long bio</h3>
+      <blockquote data-bio="long">DJ FOOL Wuilin (DJ 負我) is a Taipei-based turntablist and portablist. His real name is Yilin Wu. Originally from Taiwan, he taught himself to DJ from 2012, then trained at Scratch DJ Academy in Los Angeles and New York and at Dubspot LA. Since 2017 he has carried a Numark PT01 Scratch portable turntable wherever he travels, scratching outdoors in places such as Times Square, Taipei 101 and the Burj Al Arab, and telling the stories in his bilingual travel diary, Scratch the World. He is a member of Skratcher New York and Skratch Society, a former Manufacturing Manager at Numark, and the creator of Scratching in A Dancing Way, a free 22-episode scratch course. He has performed at the Gramercy Theatre and Arlene's Grocery in New York, and judged the Kut Up A Bao scratch competition in 2018 and 2019.</blockquote>
+      <h3>中文簡介</h3>
+      <blockquote data-bio="zh" lang="zh-Hant-TW">DJ 負我（DJ FOOL Wuilin，本名吳奕霖）是台北的唱盤手與便攜式刷碟（Portablism）玩家。2012 年起靠網路資源自學 DJ，之後在洛杉磯與紐約的 Scratch DJ Academy 受訓，是 Skratcher New York 與 Skratch Society 的成員。2017 年起，他帶著 Numark PT01 Scratch 到世界各地的城市戶外刷碟，並把這些故事寫成中英雙語的刷碟旅記「Scratch the World」。他也製作了 22 集免費刷碟教學，並擔任 Kut Up A Bao 2018 與 2019 刷碟比賽的評審。</blockquote>
+      <p>For booking, interviews and photos, see the <a href="/contact/">contact page</a>.</p>
 
-      <h2>Press kit</h2>
-      <p>For booking and press enquiries, see the <a href="/contact">contact page</a>. An electronic press kit (EPK) is available on request.</p>
+      <h2>Frequently asked questions</h2>
+      {faqs.map((f) => (<div class="faq-item"><h3>{f.q}</h3><p>{f.a}</p></div>))}
     </article>
   </main>
 </BaseLayout>
+
+<style>
+  .timeline{list-style:none;padding:0;margin:0}
+  .timeline li{display:grid;grid-template-columns:4rem 1fr;gap:.8rem;padding:.8rem 0;border-top:1px solid var(--line)}
+  .timeline li:last-child{border-bottom:1px solid var(--line)}
+  figure{margin:1.4rem 0}
+  figure img{margin:0}
+  figure.portrait{max-width:420px;margin-inline:auto}
+  figcaption{margin-top:.5rem;color:var(--muted);font-size:.85rem}
+  blockquote{margin:.4rem 0 1.4rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+</style>
