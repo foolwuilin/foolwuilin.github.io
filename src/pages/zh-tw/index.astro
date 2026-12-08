@@ -20,6 +20,7 @@ const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',i
     <h1>中文文章</h1>
     <p class="lead">DJ 負我（吳奕霖）帶著便攜式唱盤環遊世界刷碟的故事、器材與教學。</p>
     <p><a href="/zh-tw/cities/"><strong>🌍 依城市瀏覽</strong></a>——我刷過的每一座城市和國家。</p>
+    <p><a href="/zh-tw/about/"><strong>關於 DJ 負我</strong></a>——我的經歷、年表和媒體簡介。</p>
     <div class="grid cols-3" style="margin-top:1.5rem">
       {items.map((e) => (
         <PostCard url={`/zh-tw/${e.slug}`} coverImage={e.data.coverImage} coverAlt={e.data.coverAlt} category={e.data.location} title={e.data.title} summary={e.data.summary} tags={e.data.tags} />

@@ -17,14 +17,15 @@ export const GET: APIRoute = async () => {
     `# ${SITE.name}`,
     '',
     `> ${SITE.name} (also known as ${SITE.altNames.join(', ')}) is a Taipei-based turntablist and portablist. ` +
-      'He practises portablism — portable scratch DJing on a battery-powered turntable such as the Numark PT01 Scratch with a Mixfader — ' +
+      'He practises portablism — portable scratch DJing on a battery-powered turntable such as the Numark PT01 Scratch — ' +
       'and documents outdoor scratch sessions city by city in the "Scratch the World" travel diary, alongside scratch tutorials, gear guides and a Q&A.',
     '',
     `Site: ${SITE.url}/  ·  Traditional Chinese: ${abs('/zh-tw')}`,
     `Profiles: ${sameAs.join(' · ')}`,
     '',
     '## Key pages',
-    line(abs('/about'), `About ${SITE.name}`, 'bio, training (Scratch DJ Academy NYC & LA, Dubspot LA) and affiliations'),
+    line(abs('/about'), `About ${SITE.name}`, 'bio, timeline, training (Scratch DJ Academy LA & NYC, Dubspot LA), affiliations and press kit'),
+    line(abs('/zh-tw/about'), '關於 DJ 負我（DJ FOOL Wuilin）', 'Traditional Chinese bio, timeline and press kit'),
     line(abs('/qa'), 'Scratching & Portablism Q&A', 'short answers about portablism, gear and scratching'),
     line(abs('/scratch-the-world'), 'Scratch the World', 'city-by-city portable scratch travel diary'),
     line(abs('/scratch-the-world/cities'), 'Scratch the World by city', 'every city and country DJ FOOL Wuilin has scratched in, with session counts'),

@@ -4,14 +4,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { SITE, abs, sameAs, PERSON_ID, KNOWS_ABOUT } from '../lib/site';
 import { cityOf, groupByCountry, type Session } from '../lib/cities';
 import { getCollection } from 'astro:content';
-
-// Photos live on Cloudinary (never in the repo). Crops are explicit so the layout is stable.
-const CLD = 'https://res.cloudinary.com/nkbzi14a/image/upload';
-const photos = {
-  shenzhen: `${CLD}/f_auto,q_auto,w_1440/stw/about-shenzhen.jpg`,
-  dubai: `${CLD}/f_auto,q_auto,w_840/stw/about-burj-khalifa-2025-08-14.jpg`,
-  academy: `${CLD}/c_crop,x_60,y_20,w_1320,h_880/f_auto,q_auto,w_1320/stw/about-scratch-dj-academy.jpg`,
-};
+import { ABOUT_PHOTOS as photos } from '../data/about-photos';
 
 // Session numbers are counted from the published diary entries, so they never go stale.
 const sessions: Session[] = (await getCollection('scratch-the-world'))
@@ -22,6 +15,12 @@ const countries = groupByCountry(sessions);
 const nCities = countries.reduce((n, c) => n + c.cities.length, 0);
 
 const definition = 'DJ FOOL Wuilin (DJ 負我) is a Taipei-based turntablist and portablist who has carried a Numark PT01 Scratch to scratch outdoors in cities around the world since 2017, documented in his Scratch the World travel diary.';
+
+const alternates = [
+  { hreflang: 'en', href: abs('/about') },
+  { hreflang: 'zh-Hant-TW', href: abs('/zh-tw/about') },
+  { hreflang: 'x-default', href: abs('/about') },
+];
 
 const faqs = [
   { q: 'Who is DJ FOOL Wuilin?', a: definition + ' His real name is Yilin Wu (吳奕霖).' },
@@ -65,9 +64,10 @@ const breadcrumbLd = {
   ],
 };
 ---
-<BaseLayout title="About: Taipei Turntablist & Portablist" description="DJ FOOL Wuilin (DJ 負我, Yilin Wu) is a Taipei turntablist and portablist scratching the world on a Numark PT01 Scratch since 2017. Bio, timeline and press kit." type="profile" image={photos.shenzhen} jsonld={[profileLd, personLd, faqLd, breadcrumbLd]}>
+<BaseLayout title="About: Taipei Turntablist & Portablist" description="DJ FOOL Wuilin (DJ 負我, Yilin Wu) is a Taipei turntablist and portablist scratching the world on a Numark PT01 Scratch since 2017. Bio, timeline and press kit." type="profile" image={photos.shenzhen} jsonld={[profileLd, personLd, faqLd, breadcrumbLd]} alternates={alternates}>
   <Breadcrumbs items={[{label:'Home',href:'/'},{label:'About'}]} />
   <main class="container section">
+    <p class="meta"><strong>English (this page)</strong> ・ 🌐 <a href="/zh-tw/about/">中文</a></p>
     <article class="prose">
       <h1>About DJ FOOL Wuilin</h1>
       <p class="lead">{definition}</p>

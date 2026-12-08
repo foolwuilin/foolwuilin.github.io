@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE, abs, sameAs, personRef } from '../../lib/site';
+import { cityOf, groupByCountry, type Session } from '../../lib/cities';
+import { ABOUT_PHOTOS as photos } from '../../data/about-photos';
+import { getCollection } from 'astro:content';
+
+// Session numbers are counted from the published Chinese diary entries (city/country come from the English data).
+const en = new Map((await getCollection('scratch-the-world')).filter((e) => !e.data.draft).map((e) => [e.slug, e]));
+const sessions: Session[] = (await getCollection('zh'))
+  .filter((e) => !e.data.draft && e.data.section === 'scratch-the-world')
+  .map((z) => { const e = en.get(z.data.enSlug); return e ? { slug: z.slug, title: z.data.title, date: z.data.date, location: e.data.location, info: cityOf(e.data.location, e.data.country) } : null; })
+  .filter((s): s is Session => !!s && !!s.info);
+const countries = groupByCountry(sessions);
+const nCities = countries.reduce((n, c) => n + c.cities.length, 0);
+
+const pageUrl = abs('/zh-tw/about');
+const enUrl = abs('/about');
+const definition = 'DJ 負我（DJ FOOL Wuilin）是台北的唱盤手與便攜式刷碟（Portablism）玩家，從 2017 年起帶著 Numark PT01 Scratch 到世界各地的城市戶外刷碟，並記錄在「Scratch the World」刷碟旅記。';
+
+const faqs = [
+  { q: 'DJ 負我是誰？', a: definition + '本名吳奕霖（Yilin Wu）。' },
+  { q: 'DJ 負我和其他叫「DJ FOOL」的人是同一個人嗎？', a: '不是。他的英文藝名是完整的「DJ FOOL Wuilin」，中文是「DJ 負我」，和其他使用 DJ FOOL 這個名字的人沒有關係，也和歌名裡有「負我」的 DJ 版歌曲無關。' },
+  { q: 'DJ 負我用什麼唱盤刷碟？', a: 'Numark PT01 Scratch 攜帶式唱盤。他有兩台，目前搭配 Audio Innovate Mini Innofader 推桿和 Shure M44-7 唱頭。' },
+  { q: '哪裡可以看 DJ 負我的刷碟教學？', a: '他的 YouTube 頻道 @foolwuilin 有 22 集免費的「DJ 刷碟教學」（Scratching in A Dancing Way），中文講解、英文字幕，從 baby scratch 教到 5-click flare。' },
+];
+
+const profileLd = {
+  '@context':'https://schema.org','@type':'ProfilePage', url: pageUrl, name:'關於 DJ 負我（DJ FOOL Wuilin）', inLanguage:'zh-Hant-TW',
+  mainEntity:{ ...personRef, description: definition, image:[photos.shenzhen, photos.dubai], sameAs },
+};
+const faqLd = {
+  '@context':'https://schema.org','@type':'FAQPage', inLanguage:'zh-Hant-TW',
+  mainEntity: faqs.map((f) => ({'@type':'Question', name:f.q, acceptedAnswer:{'@type':'Answer', text:f.a}})),
+};
+const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
+  {'@type':'ListItem',position:1,name:'首頁',item:SITE.url},
+  {'@type':'ListItem',position:2,name:'中文文章',item:abs('/zh-tw')},
+  {'@type':'ListItem',position:3,name:'關於 DJ 負我',item:pageUrl}]};
+const alternates = [
+  { hreflang: 'en', href: enUrl },
+  { hreflang: 'zh-Hant-TW', href: pageUrl },
+  { hreflang: 'x-default', href: enUrl },
+];
+---
+<BaseLayout title="DJ 負我是誰？台北唱盤手與便攜式刷碟玩家" description="DJ 負我（DJ FOOL Wuilin，本名吳奕霖）是台北的唱盤手與便攜式刷碟玩家，2017 年起帶著 Numark PT01 Scratch 到世界各地戶外刷碟。完整經歷、年表與媒體簡介。" lang="zh-Hant-TW" type="profile" image={photos.shenzhen} jsonld={[profileLd, faqLd, breadcrumbLd]} alternates={alternates}>
+  <nav class="breadcrumbs container" aria-label="Breadcrumb"><a href="/">首頁</a> › <a href="/zh-tw/">中文文章</a> › 關於 DJ 負我</nav>
+  <main class="container section">
+    <p class="meta">🌐 <a href="/about/">English</a> ・ <strong>中文（本頁）</strong></p>
+    <article class="prose">
+      <h1>關於 DJ 負我（DJ FOOL Wuilin）</h1>
+      <p class="lead">{definition}</p>
+
+      <figure>
+        <img src={photos.shenzhen} width="1440" height="807" alt="DJ 負我（DJ FOOL Wuilin）傍晚在中國深圳戶外刷碟，背後是摩天大樓" />
+        <figcaption>在中國深圳刷碟。</figcaption>
+      </figure>
+
+      <h2>DJ 負我是誰</h2>
+      <p>DJ 負我本名<strong>吳奕霖（Yilin Wu）</strong>，來自台灣。大約 2012 年，他開始靠 YouTube 影片等網路資源自學 DJ。</p>
+      <p>之後他到 <strong>Scratch DJ Academy</strong> 受訓：2016 年 4 月到 7 月在洛杉磯，老師是 DJ Revolution 和 Mr. Choc；2017 到 2018 年在紐約，老師是 DJ Dirty Digits、Esquire 和 Precision。他也在洛杉磯的 <strong>Dubspot</strong> 上過 DJ 課程。</p>
+      <figure>
+        <img src={photos.academy} width="1320" height="880" loading="lazy" alt="DJ 負我在 Scratch DJ Academy 用兩台唱盤和混音器刷碟" />
+        <figcaption>在 Scratch DJ Academy。</figcaption>
+      </figure>
+      <p>他最為人所知的是<a href="/zh-tw/what-is-portablism/">便攜式刷碟（Portablism）</a>：不進 DJ 台，只用一台裝電池的小唱盤，走到哪刷到哪。他不管什麼天氣都在紐約和台北的公園拍刷碟影片，因此受到紐約 DJ 的注意，加入了 <strong>Skratcher New York</strong>。他也是 Skratch Society 和世新 HDC 的成員。</p>
+      <p>他也從製造端看過這些器材。2018 年 8 月到 2020 年 9 月，他在 <strong>Numark</strong>（inMusic）擔任製造經理，而他帶著旅行的 PT01 Scratch 就是 Numark 的產品。另外，他從 2004 年開始跳街舞，2005 到 2007 年在世新大學的社團教 house dance。</p>
+
+      <h2>Scratch the World 刷碟旅記</h2>
+      <p>他的想法很簡單：旅行時刷碟，就像觀光客拍照。照片留住一個瞬間，刷碟也可以。<a href="/zh-tw/">Scratch the World</a> 就是這些瞬間的日記，目前寫了 {sessions.length} 場，分布在 <a href="/zh-tw/cities/">{countries.length} 個國家、{nCities} 座城市</a>，從紐約時代廣場、台北 101 到杜拜帆船飯店。</p>
+      <figure class="portrait">
+        <img src={photos.dubai} width="840" height="1494" loading="lazy" alt="DJ 負我在杜拜哈里發塔下，把攜帶式唱盤放在腿上刷碟" />
+        <figcaption>2025 年 8 月，杜拜哈里發塔下。</figcaption>
+      </figure>
+
+      <h2>年表</h2>
+      <ul class="timeline">
+        <li><strong>2012</strong><span>開始靠網路影片自學 DJ。</span></li>
+        <li><strong>2016</strong><span>在洛杉磯 Scratch DJ Academy 受訓，老師是 DJ Revolution 和 Mr. Choc。</span></li>
+        <li><strong>2017</strong><span>在紐約 Scratch DJ Academy 受訓，直到 2018 年，老師是 DJ Dirty Digits、Esquire 和 Precision。6 月在曼哈頓拍下<a href="/zh-tw/where-scratch-the-world-began-manhattan-2017/">第一場 Scratch the World</a>。與柳暢源（Rice Boy Liu）在紐約 Gramercy Theatre 的 Echo Music Festival 演出。年底在<a href="/zh-tw/times-square-nyc/">時代廣場刷碟</a>。</span></li>
+        <li><strong>2018</strong><span>與樂團 The Underground Channel 在紐約 Arlene's Grocery 的 Fusion Live Music Fair 演出。推出「DJ 刷碟教學」系列影片。8 月加入 Numark 擔任製造經理。擔任 Kut Up A Bao 2018 刷碟比賽評審。</span></li>
+        <li><strong>2019</strong><span>完成 22 集「DJ 刷碟教學」。在技嘉（Gigabyte）的新春活動演出。擔任 Kut Up A Bao 2019 台灣區賽事評審。</span></li>
+        <li><strong>2020</strong><span>9 月離開 Numark。</span></li>
+        <li><strong>2022</strong><span>農曆新年前<a href="/zh-tw/scratching-for-lunar-new-year-at-shanghai-no1-yaohan/">在上海刷碟</a>。</span></li>
+        <li><strong>2025</strong><span>帶著唱盤到杜拜，<a href="/zh-tw/burj-al-arab-dubai/">在帆船飯店旁刷碟</a>。</span></li>
+        <li><strong>2026</strong><span><a href="/zh-tw/year-in-review-9th-anniversary/">Scratch the World 滿九年</a>，一年內在台灣、日本、中國和阿聯刷了大約 60 個地點。這個網站上線。</span></li>
+      </ul>
+
+      <h2>教學與器材</h2>
+      <p>他的免費影片課程<a href="/tutorials/scratching-in-a-dancing-way/">「DJ 刷碟教學」（Scratching in A Dancing Way）</a>共 22 集，中文講解、英文字幕。想從第一招開始，可以先看 <a href="/zh-tw/how-to-baby-scratch/">baby scratch 文字教學</a>。器材方面，請看<a href="/zh-tw/my-portablism-setup/">他的便攜式刷碟器材</a>和 <a href="/zh-tw/numark-pt01-scratch-review/">Numark PT01 Scratch 長期評測</a>。</p>
+
+      <h2 id="press-kit">媒體簡介</h2>
+      <p>請完整寫出 <strong>DJ 負我</strong>或 <strong>DJ FOOL Wuilin</strong>，不要簡寫成 DJ FOOL。以下簡介歡迎活動、報導和訪談直接使用，英文版在 <a href="/about/#press-kit">English press kit</a>。</p>
+      <h3>短版</h3>
+      <blockquote>DJ 負我（DJ FOOL Wuilin）是台北的唱盤手與便攜式刷碟（Portablism）玩家，2017 年起帶著 Numark PT01 Scratch 到世界各地的城市戶外刷碟，並寫成刷碟旅記「Scratch the World」。他是 Skratcher New York 與 Skratch Society 的成員。</blockquote>
+      <h3>長版</h3>
+      <blockquote>DJ 負我（DJ FOOL Wuilin，本名吳奕霖）是台北的唱盤手與便攜式刷碟（Portablism）玩家。他從 2012 年開始靠網路資源自學 DJ，之後在洛杉磯與紐約的 Scratch DJ Academy 受訓。2017 年起，他帶著 Numark PT01 Scratch 攜帶式唱盤旅行，在紐約時代廣場、台北 101、杜拜帆船飯店等地的戶外刷碟，並把這些故事寫成中英雙語的刷碟旅記「Scratch the World」。他是 Skratcher New York 與 Skratch Society 的成員，曾任 Numark 製造經理，製作了 22 集免費的「DJ 刷碟教學」，也曾在紐約 Gramercy Theatre 和 Arlene's Grocery 演出，並擔任 Kut Up A Bao 2018 與 2019 刷碟比賽的評審。</blockquote>
+      <p>演出邀約、訪談和照片，請見<a href="/contact/">聯絡頁面（英文）</a>。</p>
+
+      <h2>常見問答</h2>
+      {faqs.map((f) => (<div class="faq-item"><h3>{f.q}</h3><p>{f.a}</p></div>))}
+    </article>
+  </main>
+</BaseLayout>
+
+<style>
+  .timeline{list-style:none;padding:0;margin:0}
+  .timeline li{display:grid;grid-template-columns:4rem 1fr;gap:.8rem;padding:.8rem 0;border-top:1px solid var(--line)}
+  .timeline li:last-child{border-bottom:1px solid var(--line)}
+  figure{margin:1.4rem 0}
+  figure img{margin:0}
+  figure.portrait{max-width:420px;margin-inline:auto}
+  figcaption{margin-top:.5rem;color:var(--muted);font-size:.85rem}
+  blockquote{margin:.4rem 0 1.4rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+</style>
