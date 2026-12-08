@@ -7,7 +7,7 @@ enSlug: cutting-close-to-home-at-mcgolrick-park-greenpoint
 location: McGolrick Park，布魯克林 Greenpoint
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/47-mcgolrick-park-2018-02-04.jpg
 coverAlt: DJ 負我在布魯克林 Greenpoint 的 McGolrick Park，冬天光禿的大樹下，用野餐桌上的攜帶式唱盤刷碟
-youtube: ''
+youtube: GYo4uEqZgUI
 instagram: https://www.instagram.com/p/BewGyuoAdoV/
 tags:
   - New York
