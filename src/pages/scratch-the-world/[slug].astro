@@ -29,7 +29,7 @@ const articleLd = {'@context':'https://schema.org','@type':'BlogPosting',
   inLanguage:'en', keywords:d.tags,
   author:personRef, publisher:personRef,
   mainEntityOfPage:pageUrl,
-  ...(d.gear?{mentions:[{'@type':'Product',name:d.gear.split('+')[0].trim()}]}:{}),
+  ...(d.gear?{mentions:[{'@type':'Thing',name:d.gear.split('+')[0].trim()}]}:{}),
   contentLocation:{'@type':'Place',name:d.location, ...(d.lat&&d.lng?{geo:{'@type':'GeoCoordinates',latitude:d.lat,longitude:d.lng}}:{})}};
 const videoLd = d.youtube ? {'@context':'https://schema.org','@type':'VideoObject',
   name:d.title, description:d.summary, thumbnailUrl:img, uploadDate:d.date.toISOString(),
