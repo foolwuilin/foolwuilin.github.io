@@ -1,5 +1,5 @@
 ---
-title: Rock and Roll Scratching at Arlene's Grocery, Lower East Side
+title: 超級盃之夜的搖滾刷碟：曼哈頓下東城 Arlene's Grocery
 summary: 2018 年二月初的超級盃之夜，DJ 負我（DJ FOOL Wuilin）在曼哈頓下東城的小型搖滾俱樂部 Arlene's Grocery，帶著用電池的 Numark PT01 Scratch，和紐約搖滾樂團 The Underground Channel 一起上台刷碟。這篇寫的是那晚的樣子、這間由老雜貨店改成的搖滾俱樂部背後的故事，以及攜帶式唱盤怎麼加入樂團演出。
 date: 2018-02-07T12:00:00
 section: scratch-the-world
