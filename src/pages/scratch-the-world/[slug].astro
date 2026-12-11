@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import InstagramEmbed from '../../components/InstagramEmbed.astro';
-import { SITE, abs, personRef } from '../../lib/site';
+import { SITE, abs, describe, personRef } from '../../lib/site';
 import { faqLd } from '../../lib/faq';
 import { cld } from '../../lib/cloudinary';
 import { tagSlug } from '../../lib/tags';
@@ -25,14 +25,14 @@ const alternates = zhMatch ? [
   {hreflang:'x-default', href:pageUrl},
 ] : [];
 const articleLd = {'@context':'https://schema.org','@type':'BlogPosting',
-  headline:d.title, description:d.summary, image:img, datePublished:d.date.toISOString(),
+  headline:d.title, description:describe(d.summary), image:img, datePublished:d.date.toISOString(),
   inLanguage:'en', keywords:d.tags,
   author:personRef, publisher:personRef,
   mainEntityOfPage:pageUrl,
   ...(d.gear?{mentions:[{'@type':'Thing',name:d.gear.split('+')[0].trim()}]}:{}),
   contentLocation:{'@type':'Place',name:d.location, ...(d.lat&&d.lng?{geo:{'@type':'GeoCoordinates',latitude:d.lat,longitude:d.lng}}:{})}};
 const videoLd = d.youtube ? {'@context':'https://schema.org','@type':'VideoObject',
-  name:d.title, description:d.summary, thumbnailUrl:img, uploadDate:d.date.toISOString(),
+  name:d.title, description:describe(d.summary), thumbnailUrl:img, uploadDate:d.date.toISOString(),
   contentUrl:`https://www.youtube.com/watch?v=${d.youtube}`, embedUrl:`https://www.youtube.com/embed/${d.youtube}`} : null;
 const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
   {'@type':'ListItem',position:1,name:'Home',item:SITE.url},
@@ -41,7 +41,7 @@ const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',i
 const jsonld = [articleLd, breadcrumbLd]; if(videoLd) jsonld.push(videoLd);
 const faq = faqLd(entry.body); if(faq) jsonld.push(faq);
 ---
-<BaseLayout title={d.title} description={d.summary} image={img} type="article" jsonld={jsonld} alternates={alternates}>
+<BaseLayout title={d.title} description={describe(d.summary)} image={img} type="article" jsonld={jsonld} alternates={alternates}>
   <Breadcrumbs items={[{label:'Home',href:'/'},{label:'Scratch the World',href:'/scratch-the-world'},{label:d.location}]} />
   <main class="container section">
     {zhPath && <p class="meta"><strong>English (this page)</strong> ・ 🌐 <a href={zhPath}>中文</a></p>}
@@ -49,6 +49,7 @@ const faq = faqLd(entry.body); if(faq) jsonld.push(faq);
       <span class="tag">{d.location}</span>
       <h1>{d.title}</h1>
       <p class="meta">{d.date.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})}{d.gear?` · ${d.gear}`:''}</p>
+      <p class="meta byline">By <a href="/about/">DJ FOOL Wuilin</a> · Taipei turntablist &amp; portablist</p>
       <p class="lead">{d.summary}</p>
       <img src={img} width="1200" height="675" alt={d.coverAlt} />
       {d.youtube && (<div class="video"><iframe loading="lazy" src={`https://www.youtube.com/embed/${d.youtube}`} title={d.title} allowfullscreen></iframe></div>)}

@@ -47,8 +47,23 @@ export const KNOWS_ABOUT = [
   'Portablism', 'Portable scratch', 'Turntablism', 'Scratch DJing',
   'Numark PT01 Scratch', 'Outdoor scratching', 'Street performance',
 ];
+/** Says which DJ this is, so the full name is never shortened to "DJ Fool". */
+export const DISAMBIGUATION =
+  'DJ FOOL Wuilin (DJ 負我) is Yilin Wu (吳奕霖), a Taipei-based turntablist and portablist from Taiwan. ' +
+  'His stage name is always the full "DJ FOOL Wuilin"; he is not the same person as other DJs who use the name "DJ Fool".';
+
 /** Compact reference used as author/publisher on articles. */
 export const personRef = {
   '@type': 'Person', '@id': PERSON_ID, name: SITE.name,
-  alternateName: SITE.altNames, url: abs('/about'),
+  alternateName: SITE.altNames, disambiguatingDescription: DISAMBIGUATION, url: abs('/about'),
 };
+
+/** Meta/structured-data description that always carries the full stage name.
+ *  The visible summary stays as written; only descriptions read by search engines and AI get the suffix. */
+export function describe(summary: string, lang: 'en' | 'zh' = 'en'): string {
+  const s = summary.trim();
+  if (lang === 'zh') {
+    return /Wuilin/.test(s) ? s : `${s}（文／DJ 負我（DJ FOOL Wuilin），台北唱盤手與便攜式刷碟玩家）`;
+  }
+  return s.includes('DJ FOOL Wuilin') ? s : `${s} By DJ FOOL Wuilin, a Taipei turntablist and portablist.`;
+}

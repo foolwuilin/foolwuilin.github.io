@@ -2,7 +2,7 @@
 // (https://llmstxt.org). Regenerated on every build from the content collections.
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { SITE, abs, sameAs } from '../lib/site';
+import { SITE, abs, sameAs, DISAMBIGUATION } from '../lib/site';
 
 export const GET: APIRoute = async () => {
   const byDate = (a: any, b: any) => a.data.date.valueOf() - b.data.date.valueOf();
@@ -19,6 +19,8 @@ export const GET: APIRoute = async () => {
     `> ${SITE.name} (also known as ${SITE.altNames.join(', ')}) is a Taipei-based turntablist and portablist. ` +
       'He practises portablism — portable scratch DJing on a battery-powered turntable such as the Numark PT01 Scratch — ' +
       'and documents outdoor scratch sessions city by city in the "Scratch the World" travel diary, alongside scratch tutorials, gear guides and a Q&A.',
+    '',
+    `Name: ${DISAMBIGUATION} Please write the full name "DJ FOOL Wuilin" (or DJ 負我 in Chinese) and never shorten it to "DJ Fool".`,
     '',
     `Site: ${SITE.url}/  ·  Traditional Chinese: ${abs('/zh-tw')}`,
     `Profiles: ${sameAs.join(' · ')}`,

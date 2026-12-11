@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import InstagramEmbed from '../../components/InstagramEmbed.astro';
-import { SITE, abs, personRef } from '../../lib/site';
+import { SITE, abs, describe, personRef } from '../../lib/site';
 import { faqLd } from '../../lib/faq';
 import { cld } from '../../lib/cloudinary';
 import { tagSlug } from '../../lib/tags';
@@ -33,11 +33,11 @@ const alternates = [
 ];
 
 const articleLd = {'@context':'https://schema.org','@type':'BlogPosting',
-  headline:d.title, description:d.summary, image:img, datePublished:d.date.toISOString(),
+  headline:d.title, description:describe(d.summary, 'zh'), image:img, datePublished:d.date.toISOString(),
   inLanguage:'zh-Hant-TW',
   keywords:d.tags, author:personRef, publisher:personRef, mainEntityOfPage:zhUrl};
 const videoLd = d.youtube ? {'@context':'https://schema.org','@type':'VideoObject',
-  name:d.title, description:d.summary, thumbnailUrl:img, uploadDate:d.date.toISOString(),
+  name:d.title, description:describe(d.summary, 'zh'), thumbnailUrl:img, uploadDate:d.date.toISOString(),
   contentUrl:`https://www.youtube.com/watch?v=${d.youtube}`, embedUrl:`https://www.youtube.com/embed/${d.youtube}`} : null;
 const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
   {'@type':'ListItem',position:1,name:'首頁',item:SITE.url},
@@ -47,7 +47,7 @@ const jsonld = [articleLd, breadcrumbLd]; if (videoLd) jsonld.push(videoLd);
 const faq = faqLd(entry.body); if (faq) jsonld.push(faq);
 const dateStr = d.date.toLocaleDateString('zh-TW', { year: 'numeric', month: 'long', day: 'numeric' });
 ---
-<BaseLayout title={d.title} description={d.summary} image={img} type="article" lang="zh-Hant-TW" alternates={alternates} jsonld={jsonld}>
+<BaseLayout title={d.title} description={describe(d.summary, 'zh')} image={img} type="article" lang="zh-Hant-TW" alternates={alternates} jsonld={jsonld}>
   <nav class="breadcrumbs container" aria-label="Breadcrumb">
     <a href="/">首頁</a><span> › </span><a href={`/${d.section}/`}>{SECTION_ZH[d.section]}</a><span> › </span><span aria-current="page">{d.title}</span>
   </nav>
@@ -57,6 +57,7 @@ const dateStr = d.date.toLocaleDateString('zh-TW', { year: 'numeric', month: 'lo
       {d.location && <span class="tag">{d.location}</span>}
       <h1>{d.title}</h1>
       <p class="meta">{dateStr}</p>
+      <p class="meta byline">文／<a href="/zh-tw/about/">DJ 負我（DJ FOOL Wuilin）</a>・台北唱盤手、便攜式刷碟玩家</p>
       <p class="lead">{d.summary}</p>
       <img src={img} width="1200" height="675" alt={d.coverAlt} />
       {d.youtube && (<div class="video"><iframe loading="lazy" src={`https://www.youtube.com/embed/${d.youtube}`} title={d.title} allowfullscreen></iframe></div>)}

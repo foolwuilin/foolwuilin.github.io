@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
-import { SITE, sameAs, PERSON_ID, KNOWS_ABOUT } from '../lib/site';
+import { SITE, sameAs, PERSON_ID, KNOWS_ABOUT, DISAMBIGUATION } from '../lib/site';
 import { getCollection } from 'astro:content';
 import hero from '../assets/hero.jpg';
 
@@ -27,7 +27,7 @@ const categories = [
 const personLd = {
   '@context':'https://schema.org','@type':'Person','@id':PERSON_ID,
   knowsAbout: KNOWS_ABOUT,
-  name: SITE.name, alternateName: SITE.altNames, url: SITE.url,
+  name: SITE.name, alternateName: SITE.altNames, url: SITE.url, disambiguatingDescription: DISAMBIGUATION,
   jobTitle:'Turntablist / Portablist DJ', nationality:'Taiwanese',
   homeLocation:{'@type':'Place', name:'Taipei, Taiwan'},
   description: SITE.description, sameAs,

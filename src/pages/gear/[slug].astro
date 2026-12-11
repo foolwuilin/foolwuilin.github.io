@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import InstagramEmbed from '../../components/InstagramEmbed.astro';
-import { SITE, abs, personRef } from '../../lib/site';
+import { SITE, abs, describe, personRef } from '../../lib/site';
 import { faqLd } from '../../lib/faq';
 import { cld } from '../../lib/cloudinary';
 import { tagSlug } from '../../lib/tags';
@@ -25,7 +25,7 @@ const alternates = zhMatch ? [
   {hreflang:'x-default', href:pageUrl},
 ] : [];
 const articleLd = {'@context':'https://schema.org','@type':'Article',
-  headline:d.title, description:d.summary, image:img, datePublished:d.date.toISOString(),
+  headline:d.title, description:describe(d.summary), image:img, datePublished:d.date.toISOString(),
   author:personRef, publisher:personRef,
   mainEntityOfPage:pageUrl};
 const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
@@ -33,12 +33,13 @@ const breadcrumbLd = {'@context':'https://schema.org','@type':'BreadcrumbList',i
   {'@type':'ListItem',position:2,name:'Gear',item:abs('/gear')},
   {'@type':'ListItem',position:3,name:d.title,item:pageUrl}]};
 ---
-<BaseLayout title={d.title} description={d.summary} image={img} type="article" alternates={alternates} jsonld={[articleLd, breadcrumbLd, ...(faqLd(entry.body) ? [faqLd(entry.body)] : [])]}>
+<BaseLayout title={d.title} description={describe(d.summary)} image={img} type="article" alternates={alternates} jsonld={[articleLd, breadcrumbLd, ...(faqLd(entry.body) ? [faqLd(entry.body)] : [])]}>
   <Breadcrumbs items={[{label:'Home',href:'/'},{label:'Gear',href:'/gear'},{label:d.title}]} />
   <main class="container section">
     {zhPath && <p class="meta"><strong>English (this page)</strong> ・ 🌐 <a href={zhPath}>中文</a></p>}
     <article class="prose">
       <h1>{d.title}</h1>
+      <p class="meta byline">By <a href="/about/">DJ FOOL Wuilin</a> · Taipei turntablist &amp; portablist</p>
       <p class="lead">{d.summary}</p>
       <img src={img} width="1200" height="675" alt={d.coverAlt} />
       {d.instagram && <InstagramEmbed url={d.instagram} />}
