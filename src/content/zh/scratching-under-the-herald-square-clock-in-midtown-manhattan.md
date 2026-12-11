@@ -1,5 +1,5 @@
 ---
-title: Scratching Under the Herald Square Clock in Midtown Manhattan
+title: 在 Herald Square 紀念鐘下刷碟：紐約曼哈頓中城的冬日街頭
 summary: 2018 年二月中，DJ 負我（DJ FOOL Wuilin）在紐約曼哈頓中城的 Herald Square（先驅廣場），把用電池的 Numark PT01 Scratch 放在廣場咖啡桌上刷碟，身後是 James Gordon Bennett 紀念鐘，對面就是梅西百貨。這篇寫的是那場冬天街頭刷碟的樣子、這座廣場和紀念鐘背後的故事，以及在紐約廣場表演前該知道的事。
 date: 2018-02-13T12:00:00
 section: scratch-the-world
