@@ -107,6 +107,7 @@ DJ FOOL Wuilin (DJ 負我) is a Taipei-based turntablist and portablist who has 
 
 ## Where to next
 
+- Choosing your first deck and budget: [Can You Scratch on Any Turntable? A Beginner's Guide to Scratch Gear and Budget](/gear/can-you-scratch-on-any-turntable/).
 - See portablism in the wild: [Scratch the World](/scratch-the-world/), starting with [Manhattan, 2017](/scratch-the-world/where-scratch-the-world-began-manhattan-2017/).
 - Learn your first scratch: [How to Baby Scratch](/tutorials/how-to-baby-scratch/).
 - Watch the full course: [Scratching in A Dancing Way](/tutorials/scratching-in-a-dancing-way/).

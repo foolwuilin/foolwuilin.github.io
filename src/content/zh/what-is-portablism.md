@@ -107,6 +107,7 @@ DJ 負我（DJ FOOL Wuilin）是台北的唱盤手與便攜式刷碟玩家，201
 
 ## 下一站
 
+- 第一台器材怎麼選、要花多少錢：[唱盤機可以刷碟嗎？刷碟入門器材怎麼選](/zh-tw/can-you-scratch-on-any-turntable/)。
 - 看看真實的街頭 portablism：[Scratch the World](/zh-tw/)，從[曼哈頓 2017](/zh-tw/where-scratch-the-world-began-manhattan-2017/) 開始。
 - 學會你的第一個刷法：[Baby Scratch 教學](/zh-tw/how-to-baby-scratch/)。
 - 看完整課程：[Scratching in A Dancing Way（DJ 刷碟教學）](/tutorials/scratching-in-a-dancing-way/)。
