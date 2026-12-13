@@ -1,5 +1,5 @@
 ---
-title: A Lunar New Year Snow Cut in Williamsburg, Brooklyn
+title: 農曆新年的雪夜刷碟：在布魯克林威廉斯堡的壁畫旁
 summary: 2018 年二月中、農曆新年那個週末，DJ 負我（DJ FOOL Wuilin）晚上在紐約布魯克林的威廉斯堡（Williamsburg），坐在一面大型壁畫旁的長椅上，頂著大雪用電池供電的 Numark PT01 Scratch 刷碟，還在唱盤上蓋了一塊布，免得雪水跑進內建喇叭。這篇寫的是那場雪夜刷碟的樣子、為什麼是威廉斯堡，以及冬天在紐約戶外刷碟前該知道的事。
 date: 2018-02-18T12:00:00
 section: scratch-the-world
