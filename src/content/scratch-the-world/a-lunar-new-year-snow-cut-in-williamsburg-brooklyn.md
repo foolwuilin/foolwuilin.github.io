@@ -1,13 +1,13 @@
 ---
 title: A Lunar New Year Snow Cut in Williamsburg, Brooklyn
-summary: In mid-February 2018, on the Lunar New Year weekend, DJ FOOL Wuilin scratched on a battery-powered Numark PT01 Scratch at night in heavy snow in Williamsburg, Brooklyn, sitting on a bench beside a large mural with a rag over the deck to keep snow out of the built-in speaker. Here's what the session looked like, why Williamsburg, and what to know before scratching outdoors in New York in winter.
+summary: In mid-February 2018, on the Lunar New Year weekend, DJ FOOL Wuilin scratched on a battery-powered Numark PT01 Scratch at night in heavy snow in Williamsburg, Brooklyn, sitting on a folding chair beside a large mural with a rag over the deck to keep snow out of the built-in speaker. Here's what the session looked like, why Williamsburg, and what to know before scratching outdoors in New York in winter.
 date: 2018-02-18T12:00:00
 location: Williamsburg, Brooklyn, New York
 country: USA
 lat: 40.7146
 lng: -73.9563
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/50-williamsburg-2018-02-18.jpg
-coverAlt: DJ FOOL Wuilin scratching a portable turntable covered with a rag on a bench beside a mural during a snowy night in Williamsburg, Brooklyn
+coverAlt: DJ FOOL Wuilin scratching a portable turntable covered with a rag on a folding chair beside a mural during a snowy night in Williamsburg, Brooklyn
 youtube: O-0CLOj6-5A
 instagram: https://www.instagram.com/p/BfUw1M6AI5T/
 gear: Numark PT01 Scratch
@@ -19,7 +19,7 @@ featured: false
 draft: false
 ---
 
-**Short answer:** Williamsburg is the north Brooklyn neighborhood across the East River from Manhattan's Lower East Side, known for its old warehouses, music venues and painted walls. In mid-February 2018, on the weekend of Lunar New Year, I took a battery-powered Numark PT01 Scratch out into heavy snow at night, sat on a bench next to a big mural, and scratched with a rag draped over the turntable so the snow wouldn't get into the built-in speaker.
+**Short answer:** Williamsburg is the north Brooklyn neighborhood across the East River from Manhattan's Lower East Side, known for its old warehouses, music venues and painted walls. In mid-February 2018, on the weekend of Lunar New Year, I took a battery-powered Numark PT01 Scratch out into heavy snow at night, sat on a folding chair next to a big mural, and scratched with a rag draped over the turntable so the snow wouldn't get into the built-in speaker.
 
 ## Happy Chinese New Year, from a snowbank
 
@@ -35,7 +35,7 @@ That's the trade-off with a fully self-contained setup. The Numark PT01 Scratch 
 
 ## Snow, streetlights and a painted wall
 
-The cover frame shows the scene: night, a streetlight glowing through the falling snow, the ground fully white, and me in a heavy winter jacket and hat sitting on a bench with the deck on my lap. Right beside me is a large mural, swirling waves and clouds painted across the wall in blues, whites and dark outlines.
+The cover frame shows the scene: night, a streetlight glowing through the falling snow, the ground fully white, and me in a heavy winter jacket and hat sitting on a folding chair with the deck on my lap. Right beside me is a large mural, swirling waves and clouds painted across the wall in blues, whites and dark outlines.
 
 Painted walls like that are part of what Williamsburg is known for. A lot of the neighborhood is low-rise brick, with blank side walls, loading docks and roll-down metal gates, and over the years artists have turned many of those flat surfaces into canvases.
 
@@ -49,7 +49,7 @@ This wasn't my first time scratching in the Williamsburg snow either. The neighb
 
 ## Playing outside in New York
 
-This is the core idea of [portablism](/gear/what-is-portablism/): one portable turntable, no table, no stage, no power outlet. Everything fit on my lap on a bench.
+This is the core idea of [portablism](/gear/what-is-portablism/): one portable turntable, no table, no stage, no power outlet. Everything fit on my lap on a folding chair.
 
 On sound, New York is strict on paper. Even a battery-powered speaker technically needs an NYPD Sound Device Permit for amplified sound in public. In practice, a small built-in speaker is quiet, but the basic courtesy still matters: keep the volume reasonable, especially at night when people are sleeping nearby, and don't block a sidewalk, which after a snowstorm can be only one shoveled path wide.
 
@@ -59,7 +59,7 @@ If you try this in winter, protect the gear as well as yourself. A cloth or a pl
 
 ### Where did DJ FOOL Wuilin scratch for Lunar New Year 2018?
 
-In Williamsburg, Brooklyn, New York. In mid-February 2018, on the Lunar New Year weekend, he sat on a bench beside a large mural at night and scratched on a battery-powered Numark PT01 Scratch in heavy snow.
+In Williamsburg, Brooklyn, New York. In mid-February 2018, on the Lunar New Year weekend, he sat on a folding chair beside a large mural at night and scratched on a battery-powered Numark PT01 Scratch in heavy snow.
 
 ### Why was there a rag on the turntable?
 
