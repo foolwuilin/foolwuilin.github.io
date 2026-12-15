@@ -19,7 +19,7 @@ featured: false
 draft: false
 ---
 
-Twenty-four hours earlier I'd been crouched over the carpet at JFK, telling myself "before headed to Taiwan, let me crazy again," and cutting one last New York scratch before the gate. Now I was on the far side of the Pacific. I'm DJ FOOL Wuilin (吳奕霖), and after a whole summer of carrying a portable turntable into New York's parks, squares and departure halls, the flight had finally set me down where I'm actually from. Taiwan Taoyuan International Airport isn't a glamorous place to restart a project, but that's exactly why I liked it: Scratch the World had crossed an ocean, and its first pin on home soil was going to be right here, bag still on my shoulder, records still warm from the overhead bin.
+A couple of days earlier I'd recorded one last New York session at home in Brooklyn, with a caption that said "before headed to Taiwan, let me crazy again," and then flown out of JFK. Now I was on the far side of the Pacific. I'm DJ FOOL Wuilin (吳奕霖), and after a whole summer of carrying a portable turntable into New York's parks and squares, the flight had finally set me down where I'm actually from. Taiwan Taoyuan International Airport isn't a glamorous place to restart a project, but that's exactly why I liked it: Scratch the World had crossed an ocean, and its first pin on home soil was going to be right here, bag still on my shoulder, records still warm from the overhead bin.
 
 ## Wheels down after fifteen hours over the Pacific
 
@@ -63,4 +63,4 @@ A Numark PT01 Scratch — a battery-powered portable turntable made for scratch 
 
 ## Where to next
 
-This was the first Taiwan pin after a whole New York summer. If you want the run in order, go back to the session right before this one — [scratching at JFK before the flight home](/scratch-the-world/scratching-at-jfk-airport-before-a-flight-to-taiwan/) — and all the way back to [where Scratch the World began in Manhattan](/scratch-the-world/where-scratch-the-world-began-manhattan-2017/). And if landing somewhere new makes you want to try this yourself, start with the [how to baby scratch](/tutorials/how-to-baby-scratch/) tutorial, pack a bag, and go leave a sound somewhere unexpected.
+This was the first Taiwan pin after a whole New York summer. If you want the run in order, go back to the session right before this one — [one last cut at home in Brooklyn before the flight](/scratch-the-world/scratching-at-jfk-airport-before-a-flight-to-taiwan/) — and all the way back to [where Scratch the World began in Manhattan](/scratch-the-world/where-scratch-the-world-began-manhattan-2017/). And if landing somewhere new makes you want to try this yourself, start with the [how to baby scratch](/tutorials/how-to-baby-scratch/) tutorial, pack a bag, and go leave a sound somewhere unexpected.
