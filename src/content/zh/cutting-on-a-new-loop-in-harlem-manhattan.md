@@ -1,5 +1,5 @@
 ---
-title: Cutting on a New Loop in Harlem, Manhattan
+title: 在哈林的新 loop 上刷碟：和紐約刷碟圈朋友的室內聚會
 summary: 2018 年二月中，DJ 負我（DJ FOOL Wuilin）在紐約曼哈頓的哈林（Harlem），和紐約刷碟圈的朋友 @djcplex_nyc、@talamarc、@djpolaritybx 在室內輕鬆聚會，用電池供電的 Numark PT01 Scratch 在 C-Plex 剛做好的新 loop 上刷碟。這篇寫的是那場聚會、哈林對 DJ 文化的意義，以及在紐約室內刷碟該注意的事。
 date: 2018-02-20T12:00:00
 section: scratch-the-world
