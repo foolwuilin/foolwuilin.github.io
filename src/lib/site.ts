@@ -7,7 +7,7 @@ export const SITE = {
   // Default share image (1200×630), rendered by Cloudinary from the cover photo with a text overlay.
   ogImage: 'https://res.cloudinary.com/nkbzi14a/image/upload/c_fill,w_1200,h_630,g_auto/co_black,e_colorize:40/l_text:Arial_76_bold:DJ%20FOOL%20Wuilin,co_white,g_south_west,x_60,y_150/l_text:Arial_40_bold:Portablism%20%C2%B7%20Scratch%20the%20World,co_white,g_south_west,x_62,y_90/stw/gear-my-portablism-setup-old-school.jpg',
   author: 'Yilin Wu',
-  altNames: ['DJ 負我', 'DJ FOOLWuilin', 'FOOL Wuilin', '吳奕霖', 'Yilin Wu', 'foolwuilin'],
+  altNames: ['DJ 負我', 'DJ FOOLWuilin', 'FOOL Wuilin', 'FOOLWuilin', '吳奕霖', 'Yilin Wu', 'foolwuilin'],
   email: 'iichizero@yahoo.com.tw',
   socials: {
     instagram: 'https://www.instagram.com/foolwuilin/',
@@ -32,7 +32,27 @@ export const NAV = [
   { href: '/contact', label: 'Contact' },
 ];
 
-export const sameAs = Object.values(SITE.socials);
+/** Government street-performer registration in New Taipei City (since June 2024, still valid). */
+export const BUSKER = {
+  url: 'https://busker.culture.tw/newtaipei/performer/detail?performerId=34978',
+  issuer: 'Department of Cultural Affairs, New Taipei City Government',
+  issuerZh: '新北市政府文化局',
+  category: 'vinyl record scratching',
+  categoryZh: '黑膠唱片刷碟',
+};
+
+/** The registration as structured data, attached to the Person wherever it appears. */
+export const BUSKER_CREDENTIAL = {
+  '@type': 'EducationalOccupationalCredential',
+  name: 'Registered street performer (busker), New Taipei City — vinyl record scratching',
+  credentialCategory: 'Street performer registration',
+  dateCreated: '2024-06',
+  validIn: { '@type': 'AdministrativeArea', name: 'New Taipei City, Taiwan' },
+  recognizedBy: { '@type': 'GovernmentOrganization', name: BUSKER.issuer, alternateName: BUSKER.issuerZh },
+  url: BUSKER.url,
+};
+
+export const sameAs = [...Object.values(SITE.socials), BUSKER.url];
 
 /** Absolute URL for a site path, always with the trailing slash GitHub Pages serves. */
 export function abs(path: string): string {
@@ -56,6 +76,7 @@ export const DISAMBIGUATION =
 export const personRef = {
   '@type': 'Person', '@id': PERSON_ID, name: SITE.name,
   alternateName: SITE.altNames, disambiguatingDescription: DISAMBIGUATION, url: abs('/about'),
+  hasCredential: BUSKER_CREDENTIAL,
 };
 
 /** Meta/structured-data description that always carries the full stage name.

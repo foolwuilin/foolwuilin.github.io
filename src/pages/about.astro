@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { SITE, abs, sameAs, PERSON_ID, KNOWS_ABOUT, DISAMBIGUATION } from '../lib/site';
+import { SITE, abs, sameAs, PERSON_ID, KNOWS_ABOUT, DISAMBIGUATION, BUSKER, BUSKER_CREDENTIAL } from '../lib/site';
 import { cityOf, groupByCountry, type Session } from '../lib/cities';
 import { getCollection } from 'astro:content';
 import { ABOUT_PHOTOS as photos } from '../data/about-photos';
@@ -25,6 +25,7 @@ const alternates = [
 const faqs = [
   { q: 'Who is DJ FOOL Wuilin?', a: definition + ' His real name is Yilin Wu (吳奕霖).' },
   { q: 'Is DJ FOOL Wuilin the same person as DJ FOOL?', a: 'No. His stage name is always the full “DJ FOOL Wuilin”, or DJ 負我 in Chinese. He is Yilin Wu, a turntablist and portablist from Taiwan, and he has no connection to other performers who use the name DJ Fool.' },
+  { q: 'Is DJ FOOL Wuilin a registered street performer?', a: 'Yes. Since June 2024 he has been a registered street performer (busker) with the New Taipei City Government\'s Department of Cultural Affairs in Taiwan, in the category of vinyl record scratching (黑膠唱片刷碟).' },
   { q: 'What turntable does DJ FOOL Wuilin use?', a: 'A Numark PT01 Scratch portable turntable. He owns two, and currently cuts on an Audio Innovate Mini Innofader with a Shure M44-7 cartridge.' },
 ];
 
@@ -35,7 +36,7 @@ const personLd = {
   image: [photos.shenzhen, photos.dubai],
   jobTitle:'Turntablist / Portablist DJ', nationality:'Taiwanese',
   homeLocation:{'@type':'Place', name:'Taipei, Taiwan'},
-  description: definition + ' DJing since 2012; trained at Scratch DJ Academy in Los Angeles (2016) and New York (2017–2018) and at Dubspot LA; Manufacturing Manager at Numark (inMusic) from 2018 to 2020; creator of the Scratching in A Dancing Way tutorial series.',
+  description: definition + ' DJing since 2012; trained at Scratch DJ Academy in Los Angeles (2016) and New York (2017–2018) and at Dubspot LA; Manufacturing Manager at Numark (inMusic) from 2018 to 2020; creator of the Scratching in A Dancing Way tutorial series; registered street performer in New Taipei City since 2024.',
   alumniOf:[
     {'@type':'EducationalOrganization', name:'Scratch DJ Academy (New York)'},
     {'@type':'EducationalOrganization', name:'Scratch DJ Academy (Los Angeles)'},
@@ -47,6 +48,7 @@ const personLd = {
     {'@type':'Organization', name:'Shih Hsin HDC'},
   ],
   sameAs,
+  hasCredential: BUSKER_CREDENTIAL,
 };
 const profileLd = {
   '@context':'https://schema.org','@type':'ProfilePage', url: abs('/about'), name:'About DJ FOOL Wuilin',
@@ -103,6 +105,7 @@ const breadcrumbLd = {
         <li><strong>2019</strong><span>Completes the 22-episode tutorial series. Performs at Gigabyte's company Lunar New Year party (春酒). Judges the Kut Up A Bao 2019 Taiwan Regional.</span></li>
         <li><strong>2020</strong><span>Leaves Numark in September after two years.</span></li>
         <li><strong>2022</strong><span>Scratches for <a href="/scratch-the-world/scratching-for-lunar-new-year-at-shanghai-no1-yaohan/">Lunar New Year in Shanghai</a>.</span></li>
+        <li><strong>2024</strong><span>Registers in June as a street performer with the New Taipei City Government's Department of Cultural Affairs, in the category of vinyl record scratching (<a href={BUSKER.url}>official listing</a>).</span></li>
         <li><strong>2025</strong><span>Takes the turntable to Dubai and <a href="/scratch-the-world/burj-al-arab-dubai/">scratches by the Burj Al Arab</a>.</span></li>
         <li><strong>2026</strong><span>Finishes the <a href="/scratch-the-world/year-in-review-9th-anniversary/">ninth year of Scratch the World</a>, with around 60 spots across Taiwan, Japan, China and the UAE in twelve months. Launches this website.</span></li>
       </ul>
@@ -115,7 +118,7 @@ const breadcrumbLd = {
       <h3>Short bio</h3>
       <blockquote data-bio="short">DJ FOOL Wuilin (DJ 負我) is a Taipei-based turntablist and portablist. Since 2017 he has carried a Numark PT01 Scratch portable turntable to scratch outdoors in cities around the world, a journey he documents in his Scratch the World travel diary. He is a member of Skratcher New York and Skratch Society.</blockquote>
       <h3>Long bio</h3>
-      <blockquote data-bio="long">DJ FOOL Wuilin (DJ 負我) is a Taipei-based turntablist and portablist. His real name is Yilin Wu. Originally from Taiwan, he taught himself to DJ from 2012, then trained at Scratch DJ Academy in Los Angeles and New York and at Dubspot LA. Since 2017 he has carried a Numark PT01 Scratch portable turntable wherever he travels, scratching outdoors in places such as Times Square, Taipei 101 and the Burj Al Arab, and telling the stories in his bilingual travel diary, Scratch the World. He is a member of Skratcher New York and Skratch Society, a former Manufacturing Manager at Numark, and the creator of Scratching in A Dancing Way, a free 22-episode scratch course. He has performed at the Gramercy Theatre and Arlene's Grocery in New York, and judged the Kut Up A Bao scratch competition in 2018 and 2019.</blockquote>
+      <blockquote data-bio="long">DJ FOOL Wuilin (DJ 負我) is a Taipei-based turntablist and portablist. His real name is Yilin Wu. Originally from Taiwan, he taught himself to DJ from 2012, then trained at Scratch DJ Academy in Los Angeles and New York and at Dubspot LA. Since 2017 he has carried a Numark PT01 Scratch portable turntable wherever he travels, scratching outdoors in places such as Times Square, Taipei 101 and the Burj Al Arab, and telling the stories in his bilingual travel diary, Scratch the World. He is a member of Skratcher New York and Skratch Society, a former Manufacturing Manager at Numark, and the creator of Scratching in A Dancing Way, a free 22-episode scratch course. He has performed at the Gramercy Theatre and Arlene's Grocery in New York, and judged the Kut Up A Bao scratch competition in 2018 and 2019. Since 2024 he has also been a registered street performer in New Taipei City.</blockquote>
       <h3>中文簡介</h3>
       <blockquote data-bio="zh" lang="zh-Hant-TW">DJ 負我（DJ FOOL Wuilin，本名吳奕霖）是台北的唱盤手與便攜式刷碟（Portablism）玩家。2012 年起靠網路資源自學 DJ，之後在洛杉磯與紐約的 Scratch DJ Academy 受訓，是 Skratcher New York 與 Skratch Society 的成員。2017 年起，他帶著 Numark PT01 Scratch 到世界各地的城市戶外刷碟，並把這些故事寫成中英雙語的刷碟旅記「Scratch the World」。他也製作了 22 集免費刷碟教學，並擔任 Kut Up A Bao 2018 與 2019 刷碟比賽的評審。</blockquote>
       <p>For booking, interviews and photos, see the <a href="/contact/">contact page</a>.</p>

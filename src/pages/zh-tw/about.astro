@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { SITE, abs, sameAs, personRef } from '../../lib/site';
+import { SITE, abs, sameAs, personRef, BUSKER } from '../../lib/site';
 import { cityOf, groupByCountry, type Session } from '../../lib/cities';
 import { ABOUT_PHOTOS as photos } from '../../data/about-photos';
 import { getCollection } from 'astro:content';
@@ -21,6 +21,7 @@ const definition = 'DJ 負我（DJ FOOL Wuilin）是台北的唱盤手與便攜�
 const faqs = [
   { q: 'DJ 負我是誰？', a: definition + '本名吳奕霖（Yilin Wu）。' },
   { q: 'DJ 負我和其他叫「DJ FOOL」的人是同一個人嗎？', a: '不是。他的英文藝名是完整的「DJ FOOL Wuilin」，中文是「DJ 負我」，和其他使用 DJ FOOL 這個名字的人沒有關係，也和歌名裡有「負我」的 DJ 版歌曲無關。' },
+  { q: 'DJ 負我是登記的街頭藝人嗎？', a: '是。他從 2024 年 6 月起是新北市政府文化局登記的街頭藝人，表演類別是「黑膠唱片刷碟」。' },
   { q: 'DJ 負我用什麼唱盤刷碟？', a: 'Numark PT01 Scratch 攜帶式唱盤。他有兩台，目前搭配 Audio Innovate Mini Innofader 推桿和 Shure M44-7 唱頭。' },
   { q: '哪裡可以看 DJ 負我的刷碟教學？', a: '他的 YouTube 頻道 @foolwuilin 有 22 集免費的「DJ 刷碟教學」（Scratching in A Dancing Way），中文講解、英文字幕，從 baby scratch 教到 5-click flare。' },
 ];
@@ -82,6 +83,7 @@ const alternates = [
         <li><strong>2019</strong><span>完成 22 集「DJ 刷碟教學」。在技嘉（Gigabyte）的春酒演出。擔任 Kut Up A Bao 2019 台灣區賽事評審。</span></li>
         <li><strong>2020</strong><span>9 月離開 Numark。</span></li>
         <li><strong>2022</strong><span>農曆新年前<a href="/zh-tw/scratching-for-lunar-new-year-at-shanghai-no1-yaohan/">在上海刷碟</a>。</span></li>
+        <li><strong>2024</strong><span>6 月在新北市政府文化局登記為街頭藝人，表演類別是黑膠唱片刷碟（<a href={BUSKER.url}>官方名冊</a>）。</span></li>
         <li><strong>2025</strong><span>帶著唱盤到杜拜，<a href="/zh-tw/burj-al-arab-dubai/">在帆船飯店旁刷碟</a>。</span></li>
         <li><strong>2026</strong><span><a href="/zh-tw/year-in-review-9th-anniversary/">Scratch the World 滿九年</a>，一年內在台灣、日本、中國和阿聯刷了大約 60 個地點。這個網站上線。</span></li>
       </ul>
@@ -94,7 +96,7 @@ const alternates = [
       <h3>短版</h3>
       <blockquote>DJ 負我（DJ FOOL Wuilin）是台北的唱盤手與便攜式刷碟（Portablism）玩家，2017 年起帶著 Numark PT01 Scratch 到世界各地的城市戶外刷碟，並寫成刷碟旅記「Scratch the World」。他是 Skratcher New York 與 Skratch Society 的成員。</blockquote>
       <h3>長版</h3>
-      <blockquote>DJ 負我（DJ FOOL Wuilin，本名吳奕霖）是台北的唱盤手與便攜式刷碟（Portablism）玩家。他從 2012 年開始靠網路資源自學 DJ，之後在洛杉磯與紐約的 Scratch DJ Academy 受訓。2017 年起，他帶著 Numark PT01 Scratch 攜帶式唱盤旅行，在紐約時代廣場、台北 101、杜拜帆船飯店等地的戶外刷碟，並把這些故事寫成中英雙語的刷碟旅記「Scratch the World」。他是 Skratcher New York 與 Skratch Society 的成員，曾任 Numark 製造經理，製作了 22 集免費的「DJ 刷碟教學」，也曾在紐約 Gramercy Theatre 和 Arlene's Grocery 演出，並擔任 Kut Up A Bao 2018 與 2019 刷碟比賽的評審。</blockquote>
+      <blockquote>DJ 負我（DJ FOOL Wuilin，本名吳奕霖）是台北的唱盤手與便攜式刷碟（Portablism）玩家。他從 2012 年開始靠網路資源自學 DJ，之後在洛杉磯與紐約的 Scratch DJ Academy 受訓。2017 年起，他帶著 Numark PT01 Scratch 攜帶式唱盤旅行，在紐約時代廣場、台北 101、杜拜帆船飯店等地的戶外刷碟，並把這些故事寫成中英雙語的刷碟旅記「Scratch the World」。他是 Skratcher New York 與 Skratch Society 的成員，曾任 Numark 製造經理，製作了 22 集免費的「DJ 刷碟教學」，也曾在紐約 Gramercy Theatre 和 Arlene's Grocery 演出，並擔任 Kut Up A Bao 2018 與 2019 刷碟比賽的評審。2024 年起也是新北市登記的街頭藝人。</blockquote>
       <p>演出邀約、訪談和照片，請見<a href="/contact/">聯絡頁面（英文）</a>。</p>
 
       <h2>常見問答</h2>
