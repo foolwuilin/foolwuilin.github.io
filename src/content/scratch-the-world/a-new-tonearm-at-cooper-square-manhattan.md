@@ -8,7 +8,7 @@ lat: 40.7286
 lng: -73.9906
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/03-cooper-square-2017-07-30.jpg
 coverAlt: DJ FOOL Wuilin scratching on a Numark PT01 portable turntable at Cooper Square in Manhattan, New York
-youtube: ''
+youtube: yRvFuMv-x7I
 instagram: https://www.instagram.com/p/BXJpFLtgrMn/
 gear: Numark PT01 Scratch
 tags:

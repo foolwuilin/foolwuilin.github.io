@@ -8,7 +8,7 @@ lat: 40.7587
 lng: -73.9787
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/40-rockefeller-center-2017-12-26.jpg
 coverAlt: A portable turntable set up for street scratching at Rockefeller Center, New York, in winter
-youtube: ''
+youtube: '-ZKpCCHt6ak'
 instagram: https://www.instagram.com/p/BdJbxSpAhXN/
 gear: Numark PT01 Scratch + Mixfader
 tags:

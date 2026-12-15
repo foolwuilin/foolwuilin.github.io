@@ -8,7 +8,7 @@ lat: 40.9129
 lng: -74.1873
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/21-lambert-castle-2017-10-22.jpg
 coverAlt: DJ FOOL Wuilin and four DJ friends scratching battery-powered Numark PT01 portable turntables in front of the stone walls of Lambert Castle in Paterson, New Jersey
-youtube: ''
+youtube: DyS1uGkc5oo
 instagram: https://www.instagram.com/p/BaiQSoTgAIh/
 gear: Numark PT01 Scratch
 tags:

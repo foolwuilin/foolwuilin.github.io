@@ -7,7 +7,7 @@ enSlug: a-new-tonearm-at-cooper-square-manhattan
 location: 美國紐約 曼哈頓庫柏廣場
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/03-cooper-square-2017-07-30.jpg
 coverAlt: DJ 負我在紐約曼哈頓庫柏廣場用 Numark PT01 便攜式唱盤刷碟
-youtube: ''
+youtube: yRvFuMv-x7I
 instagram: https://www.instagram.com/p/BXJpFLtgrMn/
 tags:
   - New York

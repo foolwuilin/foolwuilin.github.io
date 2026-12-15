@@ -8,7 +8,7 @@ lat: 40.7361
 lng: -74.0256
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/23-hoboken-2017-10-30.jpg
 coverAlt: DJ FOOL Wuilin scratching on a battery-powered portable turntable on the Hoboken waterfront, with the Manhattan skyline across the Hudson River.
-youtube: ''
+youtube: BF3cdS2IyCo
 instagram: https://www.instagram.com/p/Ba2HdYwAOYh/
 gear: Numark PT01 Scratch
 tags:

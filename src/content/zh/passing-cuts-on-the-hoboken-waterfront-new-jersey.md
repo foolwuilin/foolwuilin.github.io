@@ -7,7 +7,7 @@ enSlug: passing-cuts-on-the-hoboken-waterfront-new-jersey
 location: HOBOKEN WATERFRONT 霍博肯濱水區，美國紐澤西州
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/23-hoboken-2017-10-30.jpg
 coverAlt: DJ FOOL Wuilin 在霍博肯濱水區用電池供電的攜帶式唱盤刷碟，哈德遜河對岸就是曼哈頓天際線。
-youtube: ''
+youtube: BF3cdS2IyCo
 instagram: https://www.instagram.com/p/Ba2HdYwAOYh/
 tags:
   - New Jersey

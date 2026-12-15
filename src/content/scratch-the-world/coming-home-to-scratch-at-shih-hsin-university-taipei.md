@@ -8,7 +8,7 @@ lat: 24.9889
 lng: 121.5416
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/f_auto,q_auto,w_1200/stw/18-shih-hsin-university-2017-10-07.jpg
 coverAlt: A battery-powered Numark PT01 Scratch turntable set up on the hillside campus of Shih Hsin University in Taipei's Wenshan District.
-youtube: ''
+youtube: Es-U91msrw0
 instagram: https://www.instagram.com/p/BZ7mSX2AvyG/
 gear: Numark PT01 Scratch
 tags:

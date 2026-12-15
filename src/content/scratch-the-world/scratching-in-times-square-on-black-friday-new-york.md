@@ -8,7 +8,7 @@ lat: 40.758
 lng: -73.9855
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/35-times-square-black-friday-2017-11-25.jpg
 coverAlt: DJ FOOL Wuilin scratching on a battery-powered Numark PT01 turntable in Times Square, New York, on Black Friday 2017, under the bright LED billboards.
-youtube: ''
+youtube: xodKbn_Nk_Y
 instagram: https://www.instagram.com/p/Bb5QIihgISc/
 gear: Numark PT01 Scratch + Mixfader
 tags:

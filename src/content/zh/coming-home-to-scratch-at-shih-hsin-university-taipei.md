@@ -7,7 +7,7 @@ enSlug: coming-home-to-scratch-at-shih-hsin-university-taipei
 location: 世新大學 SHIH HSIN UNIVERSITY，台北市文山區
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/f_auto,q_auto,w_1200/stw/18-shih-hsin-university-2017-10-07.jpg
 coverAlt: 一台電池供電的 Numark PT01 Scratch 便攜唱盤，架設在台北文山區世新大學的山坡校園上。
-youtube: ''
+youtube: Es-U91msrw0
 instagram: https://www.instagram.com/p/BZ7mSX2AvyG/
 tags:
   - Taipei

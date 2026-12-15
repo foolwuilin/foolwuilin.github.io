@@ -7,7 +7,7 @@ enSlug: scratching-in-central-park-during-a-november-cold-snap
 location: 美國紐約曼哈頓 中央公園
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/32-central-park-2017-11-12.jpg
 coverAlt: DJ FOOL Wuilin 在 2017 年 11 月寒流來襲的曼哈頓中央公園，用 Numark PT01 Scratch 攜帶式唱盤刷碟
-youtube: ''
+youtube: E8wl8jIeNmg
 instagram: https://www.instagram.com/p/BbXxc7QgGrc/
 tags:
   - New York

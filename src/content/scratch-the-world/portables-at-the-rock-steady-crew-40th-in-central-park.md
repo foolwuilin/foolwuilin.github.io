@@ -8,7 +8,7 @@ lat: 40.7716
 lng: -73.9713
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/04-central-park-2017-08-01.jpg
 coverAlt: Hands cutting a record on a battery-powered Numark PT01 portable turntable during an outdoor DJ cypher in Central Park, New York, July 2017
-youtube: ''
+youtube: zodCS5Nxz6c
 instagram: https://www.instagram.com/p/BXQb4umgjpR/
 gear: Numark PT01 Scratch
 tags:

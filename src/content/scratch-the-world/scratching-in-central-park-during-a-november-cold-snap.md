@@ -8,7 +8,7 @@ lat: 40.7829
 lng: -73.9654
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/32-central-park-2017-11-12.jpg
 coverAlt: DJ FOOL Wuilin scratching on a portable Numark PT01 Scratch turntable in Central Park, Manhattan, during a freezing November 2017 cold snap
-youtube: ''
+youtube: E8wl8jIeNmg
 instagram: https://www.instagram.com/p/BbXxc7QgGrc/
 gear: Numark PT01 Scratch + Mixfader
 tags:

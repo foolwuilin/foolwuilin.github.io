@@ -7,7 +7,7 @@ enSlug: a-freezing-christmas-cut-at-rockefeller-center-new-york
 location: 美國紐約 洛克斐勒中心
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/40-rockefeller-center-2017-12-26.jpg
 coverAlt: 一台便攜式唱盤架在冬天的紐約洛克斐勒中心，準備進行街頭刷碟
-youtube: ''
+youtube: '-ZKpCCHt6ak'
 instagram: https://www.instagram.com/p/BdJbxSpAhXN/
 tags:
   - New York

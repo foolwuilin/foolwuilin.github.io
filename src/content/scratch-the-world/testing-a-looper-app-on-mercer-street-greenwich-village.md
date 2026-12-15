@@ -8,7 +8,7 @@ lat: 40.7272
 lng: -73.9967
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/34-mercer-playground-2017-11-18.jpg
 coverAlt: DJ FOOL Wuilin cutting on a battery-powered Numark PT01 Scratch portable turntable on the Mercer Street sidewalk beside Mercer Playground in Greenwich Village, New York
-youtube: ''
+youtube: DsC2vVPqGGs
 instagram: https://www.instagram.com/p/Bbm7Ks2gX6T/
 gear: Numark PT01 Scratch
 tags:

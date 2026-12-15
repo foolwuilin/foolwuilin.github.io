@@ -7,7 +7,7 @@ enSlug: cavaliers-five-scratching-under-lambert-castle-in-paterson-new-jersey
 location: Lambert Castle 蘭伯特城堡，美國紐澤西州帕特森
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/21-lambert-castle-2017-10-22.jpg
 coverAlt: DJ FOOL Wuilin 和四位 DJ 朋友在紐澤西州帕特森蘭伯特城堡的石牆前，用電池供電的 Numark PT01 攜帶式唱盤刷碟
-youtube: ''
+youtube: DyS1uGkc5oo
 instagram: https://www.instagram.com/p/BaiQSoTgAIh/
 tags:
   - New Jersey

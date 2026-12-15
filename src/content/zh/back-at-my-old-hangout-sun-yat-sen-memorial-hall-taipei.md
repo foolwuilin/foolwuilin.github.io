@@ -7,7 +7,7 @@ enSlug: back-at-my-old-hangout-sun-yat-sen-memorial-hall-taipei
 location: 國父紀念館，台北
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/17-sun-yat-sen-memorial-hall-2017-09-27.jpg
 coverAlt: 一台 Numark PT01 手提唱盤放在台北國父紀念館的花崗岩廣場上，遠方是台北 101。
-youtube: ''
+youtube: fbwPTKkpMyQ
 instagram: https://www.instagram.com/p/BZhtfXSgStj/
 tags:
   - Taipei

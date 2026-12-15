@@ -7,7 +7,7 @@ enSlug: testing-a-looper-app-on-mercer-street-greenwich-village
 location: 美國紐約 格林威治村 Mercer Playground
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/34-mercer-playground-2017-11-18.jpg
 coverAlt: DJ 負我在紐約格林威治村 Mercer Street、Mercer Playground 旁的人行道上,用電池供電的 Numark PT01 Scratch 便攜式唱盤刷碟
-youtube: ''
+youtube: DsC2vVPqGGs
 instagram: https://www.instagram.com/p/Bbm7Ks2gX6T/
 tags:
   - Portablism

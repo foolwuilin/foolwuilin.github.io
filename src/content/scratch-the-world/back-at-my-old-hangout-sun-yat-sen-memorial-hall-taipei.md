@@ -8,7 +8,7 @@ lat: 25.04
 lng: 121.5601
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/17-sun-yat-sen-memorial-hall-2017-09-27.jpg
 coverAlt: A Numark PT01 portable turntable on the granite plaza of Taipei's Sun Yat-sen Memorial Hall, with Taipei 101 rising in the distance.
-youtube: ''
+youtube: fbwPTKkpMyQ
 instagram: https://www.instagram.com/p/BZhtfXSgStj/
 gear: Numark PT01 Scratch
 tags:

@@ -7,7 +7,7 @@ enSlug: scratching-in-times-square-on-black-friday-new-york
 location: 時代廣場，紐約市
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/35-times-square-black-friday-2017-11-25.jpg
 coverAlt: DJ FOOL Wuilin 於 2017 年黑色星期五在紐約時代廣場，在明亮的 LED 看板下用電池供電的 Numark PT01 唱盤刷碟。
-youtube: ''
+youtube: xodKbn_Nk_Y
 instagram: https://www.instagram.com/p/Bb5QIihgISc/
 tags:
   - New York

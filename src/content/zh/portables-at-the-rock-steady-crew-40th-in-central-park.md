@@ -7,7 +7,7 @@ enSlug: portables-at-the-rock-steady-crew-40th-in-central-park
 location: 美國紐約 中央公園 Rumsey Playfield
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/04-central-park-2017-08-01.jpg
 coverAlt: 2017 年 7 月，紐約中央公園戶外刷碟 cypher 中，雙手在電池供電的 Numark PT01 便攜式唱盤上刷黑膠
-youtube: ''
+youtube: zodCS5Nxz6c
 instagram: https://www.instagram.com/p/BXQb4umgjpR/
 tags:
   - New York
