@@ -9,6 +9,7 @@ lng: 55.1858
 coverImage: "/images/jumeirah-burj-al-arab.jpg"
 coverAlt: "DJ FOOL Wuilin scratching on a portable turntable with the sail-shaped Burj Al Arab hotel in the background at Madinat Jumeirah, Dubai"
 instagram: "https://www.instagram.com/p/DScfLfmE-sX/"
+youtube: "WE-yfwteJaU"
 gear: "Numark PT01 Scratch + Mini Innofader"
 tags:
   - "Dubai"
@@ -31,7 +32,7 @@ Here's the tip I wish someone had given me: you don't need a fancy hotel booking
 
 ## What it actually feels like out there
 
-You always catch a bit of a chill in Dubai — and I mean that in the best way. Even in the middle of July, the sea breeze rolling in keeps you so calm that you barely notice the heat. Scratching there, with that breeze going and the Burj Al Arab glowing in the background, felt unreal — peaceful and a little surreal at the same time. If you've only ever pictured Dubai as blazing hot, this spot by the water might surprise you.
+You always catch a bit of a chill in Dubai — and I mean that in the best way. Even in the middle of July, the sea breeze rolling in keeps you so calm that you barely notice the heat. In the clip I'm sitting on a shaded terrace under a string of lights, cap on backwards and earphones in, with the Burj Al Arab standing in the hazy daytime sun behind the old-style rooftops of Madinat Jumeirah. Scratching there, with that breeze going and that view behind me, felt unreal — peaceful and a little surreal at the same time. If you've only ever pictured Dubai as blazing hot, this spot by the water might surprise you.
 
 ## My travel rig (the same one, eight years strong)
 
@@ -43,7 +44,7 @@ If setting up in public in a foreign country sounds nerve-wracking, I get it —
 
 ## Why I scratch the world (and why you might too)
 
-This is what "Scratch the World" is all about. Most people visit the Burj Al Arab and leave with a photo; I like to leave with a scratch. Dubai will always sound, in my memory, like a warm sea breeze, a calm evening, and a few clean cuts in front of one of the most famous buildings on earth. Pick a place that means something to you, bring whatever gear you've got, and go make your own version.
+This is what "Scratch the World" is all about. Most people visit the Burj Al Arab and leave with a photo; I like to leave with a scratch. Dubai will always sound, in my memory, like a warm sea breeze, a calm, hazy, sunny day, and a few clean cuts in front of one of the most famous buildings on earth. Pick a place that means something to you, bring whatever gear you've got, and go make your own version.
 
 ## Frequently asked questions
 
