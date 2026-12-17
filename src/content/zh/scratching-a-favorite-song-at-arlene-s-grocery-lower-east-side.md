@@ -1,5 +1,5 @@
 ---
-title: Scratching a Favorite Song at Arlene's Grocery, Lower East Side
+title: 在 Arlene's Grocery 刷一首最愛的歌：下東城搖滾夜的第二段影片
 summary: 2018 年二月初，DJ 負我（DJ FOOL Wuilin）在曼哈頓下東城的搖滾俱樂部 Arlene's Grocery，用 Numark PT01 Scratch 和紐約搖滾樂團 The Underground Channel 同台刷碟。這是同一場演出的第二段影片，歌曲是他最喜歡的團歌之一〈Washing Machine〉；另外也聊聊這間俱樂部的小歷史，以及在一首洗腦的搖滾歌上怎麼刷碟。
 date: 2018-02-21T12:00:00
 section: scratch-the-world
