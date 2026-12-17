@@ -29,7 +29,7 @@ That's the whole story of this post, and I'm keeping it that simple. The first c
 
 ## What you can see in the clip
 
-The camera is on the floor, facing a low stage. Red and green curtains hang at the sides, and in the middle, lit up in blue, is the club's round sign: Arlene's Grocery, 20 years of rock and roll. On the left a shirtless guitarist plays a green guitar, the drummer sits under the sign, and the singer stands at the center mic with his guitar. I'm at the far right edge of the stage with the deck, mostly out of the frame, so in this one the band is really the picture.
+The camera is on the floor, facing a low stage. Curtains hang across the back and sides, and the stage lights keep washing them in different colors, teal and blue at the start, red and pink later on. In the middle is the club's round sign, Arlene's Grocery, 20 years of rock and roll, changing color with the lights. On the left a shirtless guitarist plays a green guitar, the drummer sits under the sign, the singer stands at the center mic with his guitar, and a third guitarist plays on the right. I'm at the far right edge of the stage with the deck, mostly out of the frame, so in this one the band is really the picture.
 
 The YouTube upload carries the song title in its name, "Washing Machine", along with the date and location of the show.
 
