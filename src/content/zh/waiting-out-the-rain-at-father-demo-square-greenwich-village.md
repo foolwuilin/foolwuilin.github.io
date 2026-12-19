@@ -1,5 +1,5 @@
 ---
-title: Waiting Out the Rain at Father Demo Square, Greenwich Village
+title: 等雨停：在格林威治村的 Father Demo Square 撐傘刷碟
 summary: 2018 年二月下旬，DJ 負我（DJ FOOL Wuilin）在一個下雨的灰色日子，撐著一把綠色大傘，在曼哈頓格林威治村的 Father Demo Square 用 Numark PT01 Scratch 刷碟。這座小三角形廣場位在第六大道、Bleecker Street 和 Carmine Street 交會處。這篇寫的是廣場的由來、周圍的街區，以及怎麼在這裡刷碟又不吵到別人。
 date: 2018-02-25T12:00:00
 section: scratch-the-world
