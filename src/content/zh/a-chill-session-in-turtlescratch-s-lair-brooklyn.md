@@ -1,5 +1,5 @@
 ---
-title: A Chill Session in TurtleScratch's Lair, Brooklyn
+title: 在布魯克林 TurtleScratch 的巢穴裡，放鬆刷一場
 summary: 2018 年 3 月初，DJ 負我（DJ FOOL Wuilin）帶著 Numark PT01 Scratch，到紐約刷碟好友 @turtlescratch 在布魯克林家裡的練習室（他叫那裡「巢穴」）一起刷了一場放鬆的 session。這篇寫的是影片拍到了什麼、為什麼布魯克林的冬天大家都躲進室內刷碟，以及到別人房間刷碟該有的禮儀。
 date: 2018-03-07T12:00:00
 section: scratch-the-world
