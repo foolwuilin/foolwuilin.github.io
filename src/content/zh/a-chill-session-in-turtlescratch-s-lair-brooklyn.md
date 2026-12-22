@@ -1,12 +1,12 @@
 ---
 title: 在布魯克林 TurtleScratch 的巢穴裡，放鬆刷一場
-summary: 2018 年 3 月初，DJ 負我（DJ FOOL Wuilin）帶著 Numark PT01 Scratch，到紐約刷碟好友 @turtlescratch 在布魯克林家裡的練習室（他叫那裡「巢穴」）一起刷了一場放鬆的 session。這篇寫的是影片拍到了什麼、為什麼布魯克林的冬天大家都躲進室內刷碟，以及到別人房間刷碟該有的禮儀。
+summary: 2018 年 3 月初，DJ 負我（DJ FOOL Wuilin）帶著 Numark PT01 Scratch，到紐約刷碟好友 @turtlescratch 在布魯克林的地方（影片標題叫它 TurtleScratch's Lair，「巢穴」）刷了一場放鬆的 session。這篇寫的是影片拍到了什麼、為什麼布魯克林的冬天大家都躲進室內刷碟，以及到別人房間刷碟該有的禮儀。
 date: 2018-03-07T12:00:00
 section: scratch-the-world
 enSlug: a-chill-session-in-turtlescratch-s-lair-brooklyn
 location: TurtleScratch 的巢穴，布魯克林，紐約
 coverImage: https://res.cloudinary.com/nkbzi14a/image/upload/stw/54-brooklyn-turtlescratch-2018-03-07.jpg
-coverAlt: DJ 負我在布魯克林一間灑滿陽光的家中練習室，用 Numark PT01 Scratch 攜帶式唱盤刷碟，畫面帶有 VHS 復古濾鏡
+coverAlt: DJ 負我在布魯克林 TurtleScratch 那裡一間灑滿陽光的房間，用 Numark PT01 Scratch 攜帶式唱盤刷碟，畫面帶有 VHS 復古濾鏡
 youtube: 5Nup5QHadGo
 instagram: https://www.instagram.com/p/BgAuf9tAP9N/
 tags:
@@ -16,13 +16,13 @@ tags:
 draft: false
 ---
 
-**先講結論：** 2018 年 3 月初，我（DJ 負我）跑去紐約刷碟好友 @turtlescratch 位在布魯克林的家裡練習室，他自己叫那裡「巢穴」（lair）。我帶著 Numark PT01 Scratch，兩個人輪流刷了一場很放鬆的 session，一分鐘的片段加上復古 VHS 濾鏡，放在我的 YouTube 頻道上。
+**先講結論：** 2018 年 3 月初，我（DJ 負我）跑去紐約刷碟好友 @turtlescratch 在布魯克林的地方，影片標題叫它「TurtleScratch's Lair」（巢穴）。我帶著 Numark PT01 Scratch 刷了一場很放鬆的 session，我在唱盤前的一分鐘片段加上復古 VHS 濾鏡，放在我的 YouTube 頻道上。
 
 ## 一場放鬆的 session，和一句「很快再見」
 
 那天的貼文很短，也有點感性：跟 @turtlescratch 的 chill sesh，我說我一直相信這不會是最後一次，「see you soon bro」，約好下次在世界某個地方再見，因為整個世界都是我們的家。
 
-當時我寫下來的就只有這些，我也不打算硬加戲。Turtle Scratch 是我在紐約那段日子最常一起刷碟的人之一。幾個月前，我們才和 @talamarc 一起在 [McCarren 公園曬著太陽輪流刷](/zh-tw/cutting-with-friends-at-mccarren-park-brooklyn/)。這次沒有公園、沒有野餐桌，只有他的房間、我們的唱盤和一段 beat。
+當時我寫下來的就只有這些，我也不打算硬加戲。Turtle Scratch 在我好幾場紐約的 session 裡都有出現。幾個月前，我們才和 @talamarc 一起在 [McCarren 公園曬著太陽刷碟](/zh-tw/cutting-with-friends-at-mccarren-park-brooklyn/)，在帕特森 [Lambert Castle 底下的 Cavaliers Five 那場](/zh-tw/cavaliers-five-scratching-under-lambert-castle-in-paterson-new-jersey/)他也是第一棒。這次沒有公園、沒有野餐桌，只有布魯克林的一個房間和一台唱盤。
 
 ## 鏡頭拍到了什麼
 
@@ -58,7 +58,7 @@ draft: false
 
 ### Turtle Scratch 是誰？
 
-@turtlescratch 是紐約的刷碟 DJ，2017、2018 年我常常跟他一起刷，有時在公園，有時在室內。這次 session 就在他布魯克林家裡的練習室。
+@turtlescratch 是紐約的刷碟 DJ，我 2017、2018 年好幾場 session 裡都有他，包括布魯克林的 McCarren 公園和紐澤西帕特森的 Lambert Castle。這次 session 在他布魯克林的地方，影片標題叫它 TurtleScratch's Lair。
 
 ### 在公寓裡可以玩便攜式刷碟嗎？
 
