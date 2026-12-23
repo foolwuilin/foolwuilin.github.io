@@ -1,5 +1,5 @@
 ---
-title: Phone-Only Scratch Practice in Golden Gate Park, San Francisco
+title: 只靠手機的練習：在舊金山金門公園的樹林裡刷碟
 summary: 2018 年 3 月，DJ 負我（DJ FOOL Wuilin）筆電掛了，只好用手機拍，在舊金山金門公園的高大樹林裡，用 Numark PT01 Scratch 不放音樂練一個簡單的刷碟套路。這篇寫的是影片拍到了什麼、金門公園這片種在沙丘上的森林，以及什麼是 3-click flare。
 date: 2018-03-11T12:00:00
 section: scratch-the-world
