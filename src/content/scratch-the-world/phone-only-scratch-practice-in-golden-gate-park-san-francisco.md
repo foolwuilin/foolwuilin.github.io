@@ -31,7 +31,7 @@ That's all I wrote, so that's all I'll claim. No beat, no crowd, no big set. Jus
 
 The video looks like an old camcorder tape on purpose: washed-out color, soft grain and a date stamp in the corner. It's a filter, not real tape.
 
-The phone sits low on the ground and looks up through a tangle of dry twigs and branches. Behind them I'm in a hoodie and cap, bent over the deck, which rests on a flat, cut tree stump. Tall, straight trunks rise on both sides and the sky behind them is bright white. It is a quiet corner of the park, not a stage.
+The phone sits low on the ground and looks up through a tangle of dry twigs and branches. Behind them I'm in a dark vest over a hoodie, hood up and glasses on, bent over the deck, which rests on a flat, cut tree stump. Tall, straight trunks rise on both sides and the sky behind them is bright white. It is a quiet corner of the park, not a stage.
 
 ## Golden Gate Park: a forest planted on sand
 
