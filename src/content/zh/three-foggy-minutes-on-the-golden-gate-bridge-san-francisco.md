@@ -1,5 +1,5 @@
 ---
-title: Three Foggy Minutes on the Golden Gate Bridge, San Francisco
+title: 濃霧裡的三分鐘：在舊金山金門大橋上刷碟，然後被請走
 summary: 2018 年 3 月，DJ 負我（DJ FOOL Wuilin）帶著 Numark PT01 Scratch 上了舊金山金門大橋的人行道，在濃到看不見橋塔的霧裡刷碟，大約三分鐘就被請走。這篇寫的是魚眼鏡頭拍到了什麼、為什麼霧會從金門灌進來，以及為什麼大橋人行道不是擺開來表演的地方。
 date: 2018-03-12T12:00:00
 section: scratch-the-world
