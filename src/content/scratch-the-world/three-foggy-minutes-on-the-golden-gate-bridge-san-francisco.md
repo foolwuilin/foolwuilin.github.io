@@ -31,7 +31,7 @@ That's all the caption says, so that's all I'll claim. It doesn't say who asked 
 
 The camera sits low on the sidewalk and looks up through a wide fisheye lens, so everything bends. On one side is the bridge's tall red-orange railing. On the other, a lower railing curves away, and above it the thin vertical suspender cables run up into a sky that is nothing but pale, milky fog. You can just make out the line of the cables heading toward a tower that disappears into the white.
 
-I'm crouched over the deck with a cap on under my hood, glasses on, in a dark vest over a blue jacket. A couple of other people are far down the sidewalk behind me. No crowd, no stage, just a portable turntable and a lot of fog.
+I'm crouched over the deck with a cap on under my hood, glasses on, in a dark vest over a blue jacket. The sidewalk keeps moving around me: people in jackets walk past close to the camera, a few more come up behind them, and a cyclist rolls by. Nobody stops to form a crowd, and there's no stage, just a portable turntable, a busy path and a lot of fog.
 
 ## The Golden Gate Bridge in a few facts
 
