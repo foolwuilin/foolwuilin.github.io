@@ -1,5 +1,5 @@
 ---
-title: Scratching in the Rain at the Chinatown Gate, San Francisco
+title: 雨天也擋不住：在舊金山中國城龍門前刷碟
 summary: 2018 年 3 月，DJ 負我（DJ FOOL Wuilin）在舊金山中國城的龍門（Dragon's Gate）正前方，盤腿坐在濕答答的人行道上，用 Numark PT01 Scratch 刷碟，那個禮拜舊金山下了一整個禮拜的雨。這篇寫的是片段裡拍到了什麼、1970 年落成、掛著「天下為公」匾額的龍門有什麼故事，以及想在那裡刷碟要注意什麼。
 date: 2018-03-18T12:00:00
 section: scratch-the-world
