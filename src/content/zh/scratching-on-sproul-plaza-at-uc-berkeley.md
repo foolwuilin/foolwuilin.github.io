@@ -1,5 +1,5 @@
 ---
-title: Scratching on Sproul Plaza at UC Berkeley
+title: 念不到的大學，就來刷碟：在 UC Berkeley 的 Sproul Plaza 刷碟
 summary: 2018 年 3 月下旬，DJ 負我（DJ FOOL Wuilin）在加州大學柏克萊分校的 Sproul Plaza、Sproul Hall 正前方，用 Numark PT01 Scratch 刷碟，身後樹梢露出 Sather Tower 鐘塔，還自嘲這是一間他永遠念不到的大學。這篇寫的是片段裡拍到了什麼、Sproul Plaza 為什麼重要，以及想在那裡刷碟要注意什麼。
 date: 2018-03-25T12:00:00
 section: scratch-the-world
