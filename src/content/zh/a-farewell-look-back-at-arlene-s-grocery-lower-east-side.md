@@ -1,5 +1,5 @@
 ---
-title: A Farewell Look Back at Arlene's Grocery, Lower East Side
+title: 回家前的回望：曼哈頓下東城 Arlene's Grocery 搖滾夜的最後一段影片
 summary: 2018 年三月底，準備結束紐約之旅回家前，DJ 負我（DJ FOOL Wuilin）在 Instagram 上又分享了一段影片：那晚他在曼哈頓下東城的搖滾俱樂部 Arlene's Grocery，用 Numark PT01 Scratch 和紐約搖滾樂團 The Underground Channel 同台刷碟。這篇聊聊為什麼這場演出讓他特別難忘、這間俱樂部長什麼樣子，以及客串樂團的刷碟手上台前該知道的事。
 date: 2018-03-28T12:00:00
 section: scratch-the-world
